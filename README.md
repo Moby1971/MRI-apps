@@ -64,6 +64,7 @@ sequence, its parameter template, installation instructions and a user guide.
 | **aumc_zte** (ZTE) | 004 | Zero echo time 3D radial imaging, flip angle from the session's RF calibration, optional T₂ preparation | P2ROUD, TRAJapp |
 | **aumc_epi3d** (diffusion EPI) | 001 | Diffusion-weighted EPI with all volumes read at the spin echo; existing EPI protocols apply unchanged | P2ROUD, MAPapp |
 | **aumc_afi** (B₁ map) | 002 | B₁ (flip-angle) map by actual flip-angle imaging (AFI), for MAPapp's flip-angle correction | MAPapp |
+| **aumc_girf** (gradient response) | 006 | Measures the gradient impulse response (GIRF) on a phantom, once per RF coil; P2ROUD turns it into a calibration file with which 3D UTE, 2D radial FLASH and EPI samples are placed where the gradients really put them | P2ROUD, Retrospective, MAPapp |
 
 ## Contact
 
