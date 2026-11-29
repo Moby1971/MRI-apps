@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-11-29T16:54:45Z",
+ "published": "2026-11-29T16:56:41Z",
  "apps": {
   "Retrospective": {
    "version": "0.7.2",
@@ -126,18 +126,18 @@
    }
   },
   "DATAapp": {
-   "version": "0.3.9",
-   "note": "The viewer opens at the middle slice.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/dataapp-v0.3.9",
+   "version": "0.4.0",
+   "note": "Shows the real and the T2-contrast echo time of 3D FSE VFA scans.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/dataapp-v0.4.0",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.3.9/DATAapp-0.3.9-macOS-arm64.dmg",
-    "sha256": "fe8a1eea81ef4663757de1cf2e56f9214d5d53553f817928de87d5a8e7d3ed26",
-    "size": 86391808
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.4.0/DATAapp-0.4.0-macOS-arm64.dmg",
+    "sha256": "a94e8c0958b7678125c1acdc64a0ebc1211db4fd9c089aa272992a187f6f4317",
+    "size": 86488576
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.3.9/DATAapp-0.3.9-setup.exe",
-    "sha256": "6e3a4a0bb508278ddb29bd441dd1b3601a73f277f1a21342099d18b89c87bdb8",
-    "size": 79721662
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.4.0/DATAapp-0.4.0-setup.exe",
+    "sha256": "c97af0b71703c5cb4d7de80f0e4a71e1aa800e7bed2b331d0a0d8e4ce8df85a6",
+    "size": 79773566
    }
   },
   "MAPapp": {
