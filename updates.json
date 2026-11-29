@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-11-29T10:47:01Z",
+ "published": "2026-11-29T11:41:25Z",
  "apps": {
   "Retrospective": {
    "version": "0.7.2",
@@ -18,18 +18,18 @@
    }
   },
   "P2ROUD": {
-   "version": "0.7.1",
-   "note": "GIRF calibration for 3D UTE, radial FLASH and EPI.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/p2roud-v0.7.1",
+   "version": "0.7.2",
+   "note": "GIRF for center-out radial FLASH and external navigators; radial GIRF phase fixed.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/p2roud-v0.7.2",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.7.1/P2ROUD-0.7.1-macOS-arm64.dmg",
-    "sha256": "f897cfa64ac7de33e9b3a53678679738859c29167963d4ac3748003ddb1202e9",
-    "size": 140854784
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.7.2/P2ROUD-0.7.2-macOS-arm64.dmg",
+    "sha256": "8eb18108e9f3159e59017dd97e2021c2b03521a2ae2a092d79daf383908af860",
+    "size": 140877312
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.7.1/P2ROUD-0.7.1-setup.exe",
-    "sha256": "1e62ffccb6f9be199ae4eae6a229f0952f430e77053b8be215a20a813c4fa51f",
-    "size": 116231925
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.7.2/P2ROUD-0.7.2-setup.exe",
+    "sha256": "c400418469f55c4ffd5a31b20e726d589fc9a20dda1f4af1e244377afe7d32cd",
+    "size": 116237159
    }
   },
   "T1mapp": {
