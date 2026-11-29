@@ -63,6 +63,7 @@ sequence, its parameter template, installation instructions and a user guide.
 | **aumc_ute3d** (3D UTE) | 003 | RF-spoiled 3D ultrashort echo time imaging, with its own readout gradient calibration in the scan | P2ROUD, Retrospective, TRAJapp |
 | **aumc_zte** (ZTE) | 004 | Zero echo time 3D radial imaging, flip angle from the session's RF calibration, optional T₂ preparation | P2ROUD, TRAJapp |
 | **aumc_epi3d** (diffusion EPI) | 001 | Diffusion-weighted EPI with all volumes read at the spin echo; existing EPI protocols apply unchanged | P2ROUD, MAPapp |
+| **aumc_fse3d** (3D FSE VFA) | 004 | 3D fast spin echo with variable refocusing flip angles, calculated at the start of the scan so that a long echo train keeps a high signal; the scan reports its real echo time and its T₂-equivalent echo time | P2ROUD, DATAapp |
 | **aumc_afi** (B₁ map) | 002 | B₁ (flip-angle) map by actual flip-angle imaging (AFI), for MAPapp's flip-angle correction | MAPapp |
 | **aumc_girf** (gradient response) | 006 | Measures how the gradient system follows its commands, once per RF coil on a phantom. P2ROUD turns the scan into a GIRF calibration file, which P2ROUD, Retrospective and MAPapp can use to correct 3D UTE, 2D radial FLASH and EPI readouts. | P2ROUD, Retrospective, MAPapp |
 
