@@ -1,20 +1,20 @@
 {
  "format": 1,
- "published": "2026-11-30T07:57:24Z",
+ "published": "2026-11-30T08:00:26Z",
  "apps": {
   "Retrospective": {
-   "version": "0.7.2",
-   "note": "GIRF for center-out radial FLASH and external navigators; radial GIRF phase fixed.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v0.7.2",
+   "version": "0.7.3",
+   "note": "Gradient calibrations and GIRF files for ute3d22 scans.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v0.7.3",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.7.2/Retrospective-0.7.2-macOS-arm64.dmg",
-    "sha256": "0037bb10bfd6cd7d6175d37f2a6708d8195d1f35cd233f55efaa1d1e5b74b036",
-    "size": 452772352
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.7.3/Retrospective-0.7.3-macOS-arm64.dmg",
+    "sha256": "4ba55a2968af6ae1e453d814482b72e9398d987a5a533c4cded2c2873a0fbb8a",
+    "size": 452782080
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.7.2/Retrospective-0.7.2-setup.exe",
-    "sha256": "1b6743956834b406a2c683d4665d178aaa36f71651cc3959c54de3511fe41f62",
-    "size": 376112042
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.7.3/Retrospective-0.7.3-setup.exe",
+    "sha256": "a7cdcf905811d38af73b1a06ea2fa1768f9a7e4f7a30a912653d71ec061e5104",
+    "size": 376092078
    }
   },
   "P2ROUD": {
