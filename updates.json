@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-01T19:42:55Z",
+ "published": "2026-12-01T19:44:48Z",
  "apps": {
   "Retrospective": {
    "version": "0.7.5",
@@ -111,18 +111,18 @@
    }
   },
   "TRAJapp": {
-   "version": "0.3.4",
-   "note": "Spoke tables for aumc_ute3d_003.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/trajapp-v0.3.4",
+   "version": "0.3.5",
+   "note": "Dialogs on the window.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/trajapp-v0.3.5",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/trajapp-v0.3.4/TRAJapp-0.3.4-macOS-arm64.dmg",
-    "sha256": "4438c0a629204bf4ed479823791e4089dbac6c09de5111d527999188a3fc4971",
-    "size": 77075456
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/trajapp-v0.3.5/TRAJapp-0.3.5-macOS-arm64.dmg",
+    "sha256": "061b510e9f705279800800d10f59a5dd0a28cd8b371cbb761253b82b583bc41c",
+    "size": 77147136
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/trajapp-v0.3.4/TRAJapp-0.3.4-setup.exe",
-    "sha256": "770ac5fa8de07a4c6de50dff3afa6fd8cf5ac3026125f07a41f698e12e178126",
-    "size": 69922972
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/trajapp-v0.3.5/TRAJapp-0.3.5-setup.exe",
+    "sha256": "93003d26b4a5fc4ffaa460d50ed3b13b644c83e517a22a363e21af4a4751433b",
+    "size": 69936991
    }
   },
   "DATAapp": {
