@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-01T19:38:39Z",
+ "published": "2026-12-01T19:40:47Z",
  "apps": {
   "Retrospective": {
    "version": "0.7.5",
@@ -126,18 +126,18 @@
    }
   },
   "DATAapp": {
-   "version": "0.4.2",
-   "note": "Summary says when a scan has only raw data.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/dataapp-v0.4.2",
+   "version": "0.4.3",
+   "note": "Asks before closing during an export.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/dataapp-v0.4.3",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.4.2/DATAapp-0.4.2-macOS-arm64.dmg",
-    "sha256": "8a8a1d099c4029b08a569fd00b8857cec0bbc71ae681ec03ac42ee1f933d44ec",
-    "size": 86503424
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.4.3/DATAapp-0.4.3-macOS-arm64.dmg",
+    "sha256": "f9530905c948711139b1702d04135249bfb2ee8fec00b8bb0e639b6c8821b9e6",
+    "size": 86562816
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.4.2/DATAapp-0.4.2-setup.exe",
-    "sha256": "8b7dd095f9929f923805955d6fbb2d5270068803563047dd619ef12354160f05",
-    "size": 79775714
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.4.3/DATAapp-0.4.3-setup.exe",
+    "sha256": "2d0a9e6160b2f41c1cb527dffedee07fddd9d934e03d9493f1e87f35ced11e69",
+    "size": 79826350
    }
   },
   "MAPapp": {
