@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-01T19:31:23Z",
+ "published": "2026-12-01T19:33:39Z",
  "apps": {
   "Retrospective": {
    "version": "0.7.4",
@@ -141,18 +141,18 @@
    }
   },
   "MAPapp": {
-   "version": "0.4.4",
-   "note": "Correct b-values for older diffusion scans; DICOM series outside the scanner folders; no horizontal scroll bar on small screens.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/mapapp-v0.4.4",
+   "version": "0.4.5",
+   "note": "Mask resets a drawn region; dialogs on the window.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/mapapp-v0.4.5",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.4.4/MAPapp-0.4.4-macOS-arm64.dmg",
-    "sha256": "e0e1bfa638b7146a191a2230156421401965f7ac54bfe17f701d1598d5ecd424",
-    "size": 175761408
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.4.5/MAPapp-0.4.5-macOS-arm64.dmg",
+    "sha256": "638fd1dab7521184186db33be80e801c41ac218274d2c5d23892ec5bb9c34f68",
+    "size": 175822336
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.4.4/MAPapp-0.4.4-setup.exe",
-    "sha256": "cc294c60d90af6a4d330829ffd69d31202f32014ae18874db3b9a13a0dc687ed",
-    "size": 129425995
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.4.5/MAPapp-0.4.5-setup.exe",
+    "sha256": "76358fab87d08ef734f8367b7018030a46db7b7014e6aad203e1b9e0df4e8c26",
+    "size": 129457252
    }
   }
  }
