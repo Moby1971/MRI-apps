@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-01T19:36:39Z",
+ "published": "2026-12-01T19:38:39Z",
  "apps": {
   "Retrospective": {
    "version": "0.7.5",
@@ -81,18 +81,18 @@
    }
   },
   "DSCmapp": {
-   "version": "0.3.7",
-   "note": "No horizontal scroll bar on small screens; clearer AIF advice.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/dscmapp-v0.3.7",
+   "version": "0.3.8",
+   "note": "Dialogs on the window; safer controls during tasks.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/dscmapp-v0.3.8",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dscmapp-v0.3.7/DSCmapp-0.3.7-macOS-arm64.dmg",
-    "sha256": "e7d7925004b13bab4391d6891b78dde0ead0c0e666e8e284c40b7c4e758e3bb2",
-    "size": 102723072
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dscmapp-v0.3.8/DSCmapp-0.3.8-macOS-arm64.dmg",
+    "sha256": "af63f7e467873c6b5ebe37bb1b3ce8d2eafda25cbdeca55fcc9671db6991043a",
+    "size": 102790144
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dscmapp-v0.3.7/DSCmapp-0.3.7-setup.exe",
-    "sha256": "4e48f1e167d10cd574d9ab1a820603fb4a6372b2aec7ed9a33df3adf16ccf1f2",
-    "size": 78707429
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dscmapp-v0.3.8/DSCmapp-0.3.8-setup.exe",
+    "sha256": "1f26c9831c358b13748e829a776d73feb182f38b9c5490b123b0694591a6ca0c",
+    "size": 78728378
    }
   },
   "SHIMapp": {
