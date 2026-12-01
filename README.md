@@ -72,7 +72,13 @@ show what each sequence does and how it is set up.
 
 Gustav Strijkers, Amsterdam UMC, g.j.strijkers@amsterdamumc.nl
 
-The software is provided as is, for research use. It has been tested with mouse data acquired
-with an MR Solutions preclinical 7.0T system, but this does not warrant that it meets your
-requirements or works without error. If you use the apps in a publication, please cite them as
-the manuals describe.
+## License
+
+The apps are free for noncommercial use under the
+[PolyForm Noncommercial License 1.0.0](https://github.com/Moby1971/MRI-apps/blob/main/LICENSE.md),
+for example research and teaching at universities, research institutes and hospitals. Parts made
+by others keep their own licenses.
+
+The apps are not for clinical use. They have been tested with mouse data acquired with an MR
+Solutions preclinical 7.0T system, but this does not warrant that they meet your requirements or
+work without error. If you use the apps in a publication, please cite them as the manuals describe.
