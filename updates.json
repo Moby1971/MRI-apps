@@ -1,20 +1,20 @@
 {
  "format": 1,
- "published": "2026-12-02T08:19:51Z",
+ "published": "2026-12-02T08:22:56Z",
  "apps": {
   "Retrospective": {
-   "version": "0.7.5",
-   "note": "Dialogs on the window; safer controls during tasks.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v0.7.5",
+   "version": "0.7.6",
+   "note": "Steadier controls during long tasks; needs BART 1.0 or newer.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v0.7.6",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.7.5/Retrospective-0.7.5-macOS-arm64.dmg",
-    "sha256": "dca6bd60dc7ecb77fb1aff109ed14299f910110f4d2d37b68cfa6583e6926596",
-    "size": 452893184
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.7.6/Retrospective-0.7.6-macOS-arm64.dmg",
+    "sha256": "06d8524140432a49d171bc3220e48541e50dd90689f2e289ac62e182c2c2b40a",
+    "size": 452886528
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.7.5/Retrospective-0.7.5-setup.exe",
-    "sha256": "c26daa2c9b635b1135fd0e0b38631ff7be17195d48e8920496b6d831fc5b0826",
-    "size": 376208673
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.7.6/Retrospective-0.7.6-setup.exe",
+    "sha256": "aa661f5308d359d8bc39de22e34fde6d6596a6917bd640340f6bb0069fd6f5d4",
+    "size": 376095376
    }
   },
   "P2ROUD": {
