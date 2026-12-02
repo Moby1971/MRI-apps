@@ -1,20 +1,20 @@
 {
  "format": 1,
- "published": "2026-12-02T11:43:39Z",
+ "published": "2026-12-02T11:56:10Z",
  "apps": {
   "Retrospective": {
-   "version": "0.7.7",
-   "note": "Fixes 3D scans with a radial or spiral P2ROUD table being refused; exports go beside the exam without asking.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v0.7.7",
+   "version": "0.7.8",
+   "note": "Fixes 3D scans with a radial or spiral P2ROUD table still being refused.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v0.7.8",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.7.7/Retrospective-0.7.7-macOS-arm64.dmg",
-    "sha256": "f75bbba4e6e2566416379d0d832c18b7d8eb36e629d3b5737995952dc1fdb693",
-    "size": 452951040
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.7.8/Retrospective-0.7.8-macOS-arm64.dmg",
+    "sha256": "e2345cd7301093d7351154204e5189f7e1bb4c68233aafcd607c0a5ce9e2d4a8",
+    "size": 452924416
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.7.7/Retrospective-0.7.7-setup.exe",
-    "sha256": "2ef65cc816ce1f161d49dbd33e675d45fd873ea5d1f021b4cd9dc98fc201fd5f",
-    "size": 376203169
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.7.8/Retrospective-0.7.8-setup.exe",
+    "sha256": "1645120217c8f9e91392cd5d2f61ca7aad426a9f037be60be1a061589ecfed24",
+    "size": 376165533
    }
   },
   "P2ROUD": {
