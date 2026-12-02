@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-01T19:44:48Z",
+ "published": "2026-12-02T08:19:51Z",
  "apps": {
   "Retrospective": {
    "version": "0.7.5",
@@ -18,18 +18,18 @@
    }
   },
   "P2ROUD": {
-   "version": "0.7.6",
-   "note": "Sequence tab (timing diagram of the scan); GIRF check.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/p2roud-v0.7.6",
+   "version": "0.7.8",
+   "note": "Reconstructs accelerated 3D FSE scans; faster trajectory movie for all Cartesian sequences; needs BART 1.0 or newer.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/p2roud-v0.7.8",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.7.6/P2ROUD-0.7.6-macOS-arm64.dmg",
-    "sha256": "287bc0ef5cd052861df2538f6da5d6ad6ff7eaf5cd4d3738953d6f1a9826158e",
-    "size": 142994432
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.7.8/P2ROUD-0.7.8-macOS-arm64.dmg",
+    "sha256": "226b7dda18d2650135f149b731c08fc3aeb18f8aa9a5baebdcd9c6cd84e0043c",
+    "size": 143245312
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.7.6/P2ROUD-0.7.6-setup.exe",
-    "sha256": "0281f1ce31cd7c147cac100f5be58849da94cb611a1b9b73d642f8e428f5fa02",
-    "size": 117269654
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.7.8/P2ROUD-0.7.8-setup.exe",
+    "sha256": "ced8a49be131e91276e2242fe5e7cf6d2aeafeb272f7bb3bd0d196bc7a440647",
+    "size": 117393301
    }
   },
   "T1mapp": {
