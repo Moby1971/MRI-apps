@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-02T08:25:10Z",
+ "published": "2026-12-02T08:27:11Z",
  "apps": {
   "Retrospective": {
    "version": "0.7.6",
@@ -96,18 +96,18 @@
    }
   },
   "SHIMapp": {
-   "version": "0.6.6",
-   "note": "View the images during Auto shim.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/shimapp-v0.6.6",
+   "version": "0.6.7",
+   "note": "Images can be viewed during Auto shim; needs BART 1.0 or newer.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/shimapp-v0.6.7",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/shimapp-v0.6.6/SHIMapp-0.6.6-macOS-arm64.dmg",
-    "sha256": "79cd06cb4a275caf6f66faf23e1f7aa68549c6d5701a7d6613afc87baee6d396",
-    "size": 132170752
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/shimapp-v0.6.7/SHIMapp-0.6.7-macOS-arm64.dmg",
+    "sha256": "39b87bda4a853c49a404c2e0de8917b95e759d9d5310cd5cf7c6c2c732b33603",
+    "size": 132182016
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/shimapp-v0.6.6/SHIMapp-0.6.6-setup.exe",
-    "sha256": "d4ac6261ce2a1bf8bdf92eff77f8ba890c9dea467250fb075fb3f2a68521d182",
-    "size": 108118884
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/shimapp-v0.6.7/SHIMapp-0.6.7-setup.exe",
+    "sha256": "0f0e2361016b43981beec806950d208747fd1e7d437e61bb0c48d56388e4925d",
+    "size": 108143304
    }
   },
   "TRAJapp": {
