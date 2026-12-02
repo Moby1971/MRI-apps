@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-02T11:56:10Z",
+ "published": "2026-12-02T12:22:58Z",
  "apps": {
   "Retrospective": {
    "version": "0.7.8",
@@ -141,18 +141,18 @@
    }
   },
   "MAPapp": {
-   "version": "0.4.6",
-   "note": "Steadier controls during long tasks; needs BART 1.0 or newer.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/mapapp-v0.4.6",
+   "version": "0.4.7",
+   "note": "Exports go beside the exam without asking.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/mapapp-v0.4.7",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.4.6/MAPapp-0.4.6-macOS-arm64.dmg",
-    "sha256": "420eb2795dbe90f919775c21d7d6d1be57c77cf4fac02a14ddae511575b0b6c0",
-    "size": 175821312
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.4.7/MAPapp-0.4.7-macOS-arm64.dmg",
+    "sha256": "3c9aef2757a074290466081f4a23534c4569fce06e97e4685ff15666cce7a6c7",
+    "size": 175835136
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.4.6/MAPapp-0.4.6-setup.exe",
-    "sha256": "065992de78975ba1632b5978b59ee3908a2f3b4170f31168b9451378128f6328",
-    "size": 129467068
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.4.7/MAPapp-0.4.7-setup.exe",
+    "sha256": "acfb4d88c38e253a2231c7107c0babf2a6dd9e40b42454bf59ffba3de2ef439c",
+    "size": 129458702
    }
   }
  }
