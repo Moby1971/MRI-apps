@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-02T08:22:56Z",
+ "published": "2026-12-02T08:25:10Z",
  "apps": {
   "Retrospective": {
    "version": "0.7.6",
@@ -141,18 +141,18 @@
    }
   },
   "MAPapp": {
-   "version": "0.4.5",
-   "note": "Mask resets a drawn region; dialogs on the window.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/mapapp-v0.4.5",
+   "version": "0.4.6",
+   "note": "Steadier controls during long tasks; needs BART 1.0 or newer.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/mapapp-v0.4.6",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.4.5/MAPapp-0.4.5-macOS-arm64.dmg",
-    "sha256": "638fd1dab7521184186db33be80e801c41ac218274d2c5d23892ec5bb9c34f68",
-    "size": 175822336
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.4.6/MAPapp-0.4.6-macOS-arm64.dmg",
+    "sha256": "420eb2795dbe90f919775c21d7d6d1be57c77cf4fac02a14ddae511575b0b6c0",
+    "size": 175821312
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.4.5/MAPapp-0.4.5-setup.exe",
-    "sha256": "76358fab87d08ef734f8367b7018030a46db7b7014e6aad203e1b9e0df4e8c26",
-    "size": 129457252
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.4.6/MAPapp-0.4.6-setup.exe",
+    "sha256": "065992de78975ba1632b5978b59ee3908a2f3b4170f31168b9451378128f6328",
+    "size": 129467068
    }
   }
  }
