@@ -67,7 +67,7 @@ show what each sequence does and how it is set up.
 | **aumc_fse3d** (3D FSE VFA) | 004 | 3D fast spin echo with variable refocusing flip angles, calculated at the start of the scan so that a long echo train keeps a high signal; the scan reports its real echo time and its T₂-equivalent echo time | P2ROUD, DATAapp | [PDF](https://moby1971.github.io/MRI-apps/sequences/aumc_fse3d-user-guide.pdf) |
 | **aumc_afi** (B₁ map) | 002 | B₁ (flip-angle) map by actual flip-angle imaging (AFI), for MAPapp's flip-angle correction | MAPapp | [PDF](https://moby1971.github.io/MRI-apps/sequences/aumc_afi-user-guide.pdf) |
 | **aumc_girf** (gradient response) | 006 | Measures how the gradient system follows its commands, once per RF coil on a phantom. P2ROUD turns the scan into a GIRF calibration file, which P2ROUD, Retrospective and MAPapp can use to correct 3D UTE, 2D radial FLASH and EPI readouts. | P2ROUD, Retrospective, MAPapp | [PDF](https://moby1971.github.io/MRI-apps/sequences/aumc_girf-user-guide.pdf) |
-| **aumc_eddy** (eddy currents) | 002 | Measures the eddy currents a test gradient leaves on every axis (self and cross terms) and the B₀ shift, from a few milliseconds to 2 s after it; a Python script in the package turns a scan into a short report with plots | None (own report script) | [PDF](https://moby1971.github.io/MRI-apps/sequences/aumc_eddy-user-guide.pdf) |
+| **aumc_eddy** (eddy currents) | 002 | Measures the eddy currents a test gradient leaves on every axis (self and cross terms) and the B₀ shift, from a few milliseconds to about 1 s after it; a Python script in the package turns a scan into a short report with plots | None (own report script) | [PDF](https://moby1971.github.io/MRI-apps/sequences/aumc_eddy-user-guide.pdf) |
 
 ## Contact
 
