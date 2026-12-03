@@ -1,20 +1,20 @@
 {
  "format": 1,
- "published": "2026-12-03T09:51:28Z",
+ "published": "2026-12-03T13:59:00Z",
  "apps": {
   "Retrospective": {
-   "version": "0.8.0",
-   "note": "Optional flow velocity unwrapping and a GIF collage of all flow series.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v0.8.0",
+   "version": "0.8.1",
+   "note": "Flow overlay with see-through low velocities and de-speckle; flow MRD export for the scanner.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v0.8.1",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.8.0/Retrospective-0.8.0-macOS-arm64.dmg",
-    "sha256": "8e166da938185f3a4c082cf08a2f70e6d1a2121c6bd1bad4874f227c8b827bf1",
-    "size": 453685248
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.8.1/Retrospective-0.8.1-macOS-arm64.dmg",
+    "sha256": "c0fbafcab42ae9c3cde9144ddb4d3a0cc030d8d24c4e27b4c29c7118fd4ac27a",
+    "size": 453741056
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.8.0/Retrospective-0.8.0-setup.exe",
-    "sha256": "889bbff6a9eeb4fb713fd74e81d4eb420fd3f97e78d9d45bcb2d8d93257a7a63",
-    "size": 376494688
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.8.1/Retrospective-0.8.1-setup.exe",
+    "sha256": "5356c77cc0a11eea520384a57d6c0dc6128935da4da49773608a4311bb5dce9e",
+    "size": 376655720
    }
   },
   "P2ROUD": {
