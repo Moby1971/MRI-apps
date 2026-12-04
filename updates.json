@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-04T09:10:14Z",
+ "published": "2026-12-04T09:12:11Z",
  "apps": {
   "Retrospective": {
    "version": "0.8.2",
@@ -81,18 +81,18 @@
    }
   },
   "DSCmapp": {
-   "version": "0.3.9",
-   "note": "Exported maps always belong to the exam's study.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/dscmapp-v0.3.9",
+   "version": "0.4.0",
+   "note": "Checks for updates every half hour.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/dscmapp-v0.4.0",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dscmapp-v0.3.9/DSCmapp-0.3.9-macOS-arm64.dmg",
-    "sha256": "19259a652b2bbd41d2a5f43bdfd8212788d7bd88ef86d57af5b0fb0c6af85882",
-    "size": 102828032
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dscmapp-v0.4.0/DSCmapp-0.4.0-macOS-arm64.dmg",
+    "sha256": "3c89a1384261ac23facb5736eccd487419c7aff2c006c433122d3683fb0508f2",
+    "size": 102825984
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dscmapp-v0.3.9/DSCmapp-0.3.9-setup.exe",
-    "sha256": "b67877df03f26f072ab885317fd53cffd8215aaebae78463b6c53b077b21b79b",
-    "size": 78737834
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dscmapp-v0.4.0/DSCmapp-0.4.0-setup.exe",
+    "sha256": "67c1aef7932589fd6fc273e659047d3adffd5befa5c048718cdf93e545e8b791",
+    "size": 78739007
    }
   },
   "SHIMapp": {
