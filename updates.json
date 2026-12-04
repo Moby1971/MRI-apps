@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-04T09:16:16Z",
+ "published": "2026-12-04T09:18:06Z",
  "apps": {
   "Retrospective": {
    "version": "0.8.2",
@@ -111,18 +111,18 @@
    }
   },
   "TRAJapp": {
-   "version": "0.3.6",
-   "note": "Save LUT saves the trajectory shown; small fixes.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/trajapp-v0.3.6",
+   "version": "0.3.7",
+   "note": "Checks for updates every half hour.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/trajapp-v0.3.7",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/trajapp-v0.3.6/TRAJapp-0.3.6-macOS-arm64.dmg",
-    "sha256": "cd51fe9ee3c3e5bb448ae9d143b139b9e3ecac755bec23083e5fd8c408f6dc90",
-    "size": 77146624
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/trajapp-v0.3.7/TRAJapp-0.3.7-macOS-arm64.dmg",
+    "sha256": "e248195f6c6dfddca64cf3bbba99de73c7a74a57b34a52349370b272def85c84",
+    "size": 77157376
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/trajapp-v0.3.6/TRAJapp-0.3.6-setup.exe",
-    "sha256": "75162e986a623aefce8f74c8ed05835a5c244242e32be4a772cc4c0eeecfa7a0",
-    "size": 69939628
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/trajapp-v0.3.7/TRAJapp-0.3.7-setup.exe",
+    "sha256": "388403727592a8ef1700f248a515354caea351e2b9bb789ed66c57bc775d85b4",
+    "size": 69937885
    }
   },
   "DATAapp": {
