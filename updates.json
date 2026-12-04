@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-04T10:00:20Z",
+ "published": "2026-12-04T11:13:50Z",
  "apps": {
   "Retrospective": {
    "version": "0.8.3",
@@ -141,18 +141,18 @@
    }
   },
   "MAPapp": {
-   "version": "0.4.8",
-   "note": "Correct echo times for multi-echo scans; checks for updates every half hour.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/mapapp-v0.4.8",
+   "version": "0.4.9",
+   "note": "EPI images keep the protocol's matrix size.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/mapapp-v0.4.9",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.4.8/MAPapp-0.4.8-macOS-arm64.dmg",
-    "sha256": "92b1be8f21f8a9b92176775abb60b2e2cacbfbc4836ed92372402fec1815101a",
-    "size": 175834112
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.4.9/MAPapp-0.4.9-macOS-arm64.dmg",
+    "sha256": "1d046dcbd1e6dfb51003b0c2b2b325dbac6e7de302ce399abcebb7999ef19e36",
+    "size": 175867904
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.4.8/MAPapp-0.4.8-setup.exe",
-    "sha256": "dac15d05f894d2d9c6b190e7a74f04841e0d432d932fdce09032b52ebb9cde28",
-    "size": 129476716
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.4.9/MAPapp-0.4.9-setup.exe",
+    "sha256": "53706d0a13ca1680562085a18699cff6749b254dc85948426d8a73a2d688eb46",
+    "size": 129489285
    }
   }
  }
