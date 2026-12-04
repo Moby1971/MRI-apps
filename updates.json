@@ -1,20 +1,20 @@
 {
  "format": 1,
- "published": "2026-12-04T09:57:15Z",
+ "published": "2026-12-04T10:00:20Z",
  "apps": {
   "Retrospective": {
-   "version": "0.8.2",
-   "note": "Fixes 3D scans with a spiral P2ROUD table; error messages say why; sigpy takes over if BART fails; checks for updates every half hour.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v0.8.2",
+   "version": "0.8.3",
+   "note": "Flow view zooms; navigator tab layout fixed; new icon; BART found reliably on Windows.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v0.8.3",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.8.2/Retrospective-0.8.2-macOS-arm64.dmg",
-    "sha256": "97412a33c1df159b8d10baddc2d2e19f4a7b8e2f077bf8a200bdf64617b40e74",
-    "size": 453746176
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.8.3/Retrospective-0.8.3-macOS-arm64.dmg",
+    "sha256": "e535fd4294368908a66d8df43d4968042afbada5f3b00a28b267a322aa0cffde",
+    "size": 454452224
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.8.2/Retrospective-0.8.2-setup.exe",
-    "sha256": "3fd709c1584ab4cd1e2dfec72a31985620b97d8e32a03ff3e6a1ff1537782b18",
-    "size": 376608031
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.8.3/Retrospective-0.8.3-setup.exe",
+    "sha256": "19e6a595e1aa18a471056aae6a2f290307f014b3ff70eb5cf2ef57a05c16b817",
+    "size": 376998803
    }
   },
   "P2ROUD": {
