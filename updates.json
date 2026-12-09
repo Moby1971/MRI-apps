@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-09T08:14:41Z",
+ "published": "2026-12-09T09:14:23Z",
  "apps": {
   "Retrospective": {
    "version": "0.8.4",
@@ -18,18 +18,18 @@
    }
   },
   "P2ROUD": {
-   "version": "0.8.2",
-   "note": "EPI images keep the protocol's matrix size; exported MRD files load back correctly.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/p2roud-v0.8.2",
+   "version": "0.8.3",
+   "note": "One Start/Stop button per movie.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/p2roud-v0.8.3",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.8.2/P2ROUD-0.8.2-macOS-arm64.dmg",
-    "sha256": "c34c7e244bf3baf8105f45e399f05f298b4c15e533f3adc05dba9a4f30e10273",
-    "size": 144704512
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.8.3/P2ROUD-0.8.3-macOS-arm64.dmg",
+    "sha256": "c3c4929f71c8f2d8a4dfd3b5f42bc1386cad49c837152440787a2fdbae6198f0",
+    "size": 144636928
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.8.2/P2ROUD-0.8.2-setup.exe",
-    "sha256": "1017d423d6108660e93f3229d367ef713ef01157269e4b3142408d312d5547a9",
-    "size": 118087515
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.8.3/P2ROUD-0.8.3-setup.exe",
+    "sha256": "1f1fd916c8eaf68264c7e49d7e6255421703733c19214f84d71e4dfd4b735fb2",
+    "size": 118072416
    }
   },
   "T1mapp": {
