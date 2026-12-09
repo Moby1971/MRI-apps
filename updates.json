@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-09T10:56:45Z",
+ "published": "2026-12-09T12:11:44Z",
  "apps": {
   "Retrospective": {
    "version": "0.8.5",
@@ -126,18 +126,18 @@
    }
   },
   "DATAapp": {
-   "version": "0.4.6",
-   "note": "A search for a project or animal finds the exam's MRD scans too.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/dataapp-v0.4.6",
+   "version": "0.4.7",
+   "note": "MAPapp opens T1, T2 and ADC scans; the old apps are no longer offered.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/dataapp-v0.4.7",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.4.6/DATAapp-0.4.6-macOS-arm64.dmg",
-    "sha256": "05e84be9e5bcb41aafae48c4ed842078b55d996162dacc4c1fe1b35e183ef35c",
-    "size": 86565888
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.4.7/DATAapp-0.4.7-macOS-arm64.dmg",
+    "sha256": "0545c76f901b2d8492afcead618934992e60467394927cf57dfd6817e3fa777c",
+    "size": 86575616
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.4.6/DATAapp-0.4.6-setup.exe",
-    "sha256": "626266291990c4a628353fed3a8e2264c92d8943fbe3a73b1b6eefeaa57d568d",
-    "size": 79811675
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.4.7/DATAapp-0.4.7-setup.exe",
+    "sha256": "dea30de030c095b9ac454a2b663028f59a689863527a85c9956c99168661000f",
+    "size": 79812754
    }
   },
   "MAPapp": {
