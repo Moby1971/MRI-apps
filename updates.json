@@ -1,20 +1,20 @@
 {
  "format": 1,
- "published": "2026-12-09T10:02:23Z",
+ "published": "2026-12-09T10:41:02Z",
  "apps": {
   "Retrospective": {
-   "version": "0.8.4",
-   "note": "Breathing and heart traces are now right at the start and end of a scan; one Start/Stop button per movie.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v0.8.4",
+   "version": "0.8.5",
+   "note": "No scroll bars when the window fits the screen.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v0.8.5",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.8.4/Retrospective-0.8.4-macOS-arm64.dmg",
-    "sha256": "3eb9d4dcf1fe382c549485d48e36842a2a0abe941c12af8bc763fdce8e2d7fcc",
-    "size": 454552064
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.8.5/Retrospective-0.8.5-macOS-arm64.dmg",
+    "sha256": "0f21015dbf6b8642c3157e2155f8a783c688f5669f2ebeb48d7dd194d5ec4ec5",
+    "size": 454533120
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.8.4/Retrospective-0.8.4-setup.exe",
-    "sha256": "c1b6c2d1b02eb7098401e27f5348951e034f7e7222faae916cd1d5bad83029f2",
-    "size": 377187258
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.8.5/Retrospective-0.8.5-setup.exe",
+    "sha256": "38a13c9df2dd1b49c670ddd79efa9b90e6b3c26fa51f0196411e25c8763c828f",
+    "size": 377160485
    }
   },
   "P2ROUD": {
