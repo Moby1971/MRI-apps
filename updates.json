@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-11T04:24:58Z",
+ "published": "2026-12-11T05:03:51Z",
  "apps": {
   "Retrospective": {
    "version": "0.8.5",
@@ -141,18 +141,18 @@
    }
   },
   "MAPapp": {
-   "version": "0.5.0",
-   "note": "No scroll bars when the window fits the screen.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/mapapp-v0.5.0",
+   "version": "0.5.1",
+   "note": "BIDS images are now the right way up.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/mapapp-v0.5.1",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.5.0/MAPapp-0.5.0-macOS-arm64.dmg",
-    "sha256": "05dcf790f8de95f7ab70ddf874b8225150ea40ced531cda5a563ba8967016e5d",
-    "size": 175874560
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.5.1/MAPapp-0.5.1-macOS-arm64.dmg",
+    "sha256": "85b51ba5da6d599450c22e1211bda3ba0b5b843dc6156baf7773bd52c49499bf",
+    "size": 171557376
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.5.0/MAPapp-0.5.0-setup.exe",
-    "sha256": "49a2ebd1b05e7bfad51b7fb7ebe97b40f297ec28ff52566f46d8585373032347",
-    "size": 129483526
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.5.1/MAPapp-0.5.1-setup.exe",
+    "sha256": "308898ced07281d3f47f34d16f7a0808a2465040da8acaa96178b7a4d7249e88",
+    "size": 129486284
    }
   }
  }
