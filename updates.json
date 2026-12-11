@@ -1,20 +1,20 @@
 {
  "format": 1,
- "published": "2026-12-11T18:42:11Z",
+ "published": "2026-12-11T18:53:13Z",
  "apps": {
   "Retrospective": {
-   "version": "0.8.6",
-   "note": "The reconstruction parameters file now records every setting and the engine that ran, and is also saved beside NIfTI files and in flow GIF folders.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v0.8.6",
+   "version": "0.8.7",
+   "note": "Exported MRD files reconstruct on the scanner; flow scans export their raw encodings, so the scanner shows magnitude and phase-difference images.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v0.8.7",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.8.6/Retrospective-0.8.6-macOS-arm64.dmg",
-    "sha256": "565adfbae94379aad823893d23d2cddc61ab28248579b6c258a4bc1b18d0e395",
-    "size": 454568448
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.8.7/Retrospective-0.8.7-macOS-arm64.dmg",
+    "sha256": "8ad7335e128564f89f646846c3c70ea44f41bbc06e75611225497d782fcfdf5d",
+    "size": 454561792
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.8.6/Retrospective-0.8.6-setup.exe",
-    "sha256": "67120b7698e9e4457d1725b6d053e57b1d2a3ae472f32340596a23cbf28e17c3",
-    "size": 377216725
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.8.7/Retrospective-0.8.7-setup.exe",
+    "sha256": "cd30469afa8acf4f1a07bd290cfb02455cb1b3018c1a7a541faa55f0e6b995ad",
+    "size": 377188642
    }
   },
   "P2ROUD": {
