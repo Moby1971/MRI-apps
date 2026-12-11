@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-09T12:11:44Z",
+ "published": "2026-12-11T04:24:58Z",
  "apps": {
   "Retrospective": {
    "version": "0.8.5",
@@ -18,18 +18,18 @@
    }
   },
   "P2ROUD": {
-   "version": "0.8.3",
-   "note": "One Start/Stop button per movie.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/p2roud-v0.8.3",
+   "version": "0.8.5",
+   "note": "EPI steps can be switched off; the mask no longer cuts the object. BIDS images are now the right way up.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/p2roud-v0.8.5",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.8.3/P2ROUD-0.8.3-macOS-arm64.dmg",
-    "sha256": "c3c4929f71c8f2d8a4dfd3b5f42bc1386cad49c837152440787a2fdbae6198f0",
-    "size": 144636928
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.8.5/P2ROUD-0.8.5-macOS-arm64.dmg",
+    "sha256": "546b12562199055cfc575672252a5beeb881f70a53a594814b4ad7df19dccc11",
+    "size": 143519232
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.8.3/P2ROUD-0.8.3-setup.exe",
-    "sha256": "1f1fd916c8eaf68264c7e49d7e6255421703733c19214f84d71e4dfd4b735fb2",
-    "size": 118072416
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.8.5/P2ROUD-0.8.5-setup.exe",
+    "sha256": "b21d31ca826daa1fad732bb17b9d41e8d1a90912e4447fe238a3821ba89da0a9",
+    "size": 118096538
    }
   },
   "T1mapp": {
