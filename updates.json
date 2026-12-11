@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-11T12:13:31Z",
+ "published": "2026-12-11T14:58:16Z",
  "apps": {
   "Retrospective": {
    "version": "0.8.6",
@@ -18,18 +18,18 @@
    }
   },
   "P2ROUD": {
-   "version": "0.8.6",
-   "note": "Exported images now sit exactly on the scanner's pixel grid (moved half a pixel), every BIDS export goes into a new session, and the reconstruction parameters file records every setting and the engine used.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/p2roud-v0.8.6",
+   "version": "0.8.7",
+   "note": "Fixes for EPI and flow: scans without a navigator load, exported MRD files reconstruct on the scanner, and field maps from every SHIMapp version line up.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/p2roud-v0.8.7",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.8.6/P2ROUD-0.8.6-macOS-arm64.dmg",
-    "sha256": "04b8c26f50562a0ae36f38a792066ce97b8c7d22af48467f9725bd1316c8fe70",
-    "size": 144794624
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.8.7/P2ROUD-0.8.7-macOS-arm64.dmg",
+    "sha256": "34aecff922ad3cac84f3d8fd4e5bdf32a44ff3fbb34d8aeef3f2029ffa1fe9f5",
+    "size": 144743424
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.8.6/P2ROUD-0.8.6-setup.exe",
-    "sha256": "f55e271fea519d3e3c91508da76f93a3b58057abb562fd0f34abb3761253e05c",
-    "size": 118126135
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.8.7/P2ROUD-0.8.7-setup.exe",
+    "sha256": "d34455f34d653f1c91815015c5ae3fb352201630d106f9bc535ed41b8c1db9ac",
+    "size": 118150768
    }
   },
   "T1mapp": {
