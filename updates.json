@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-11T10:54:05Z",
+ "published": "2026-12-11T12:13:31Z",
  "apps": {
   "Retrospective": {
    "version": "0.8.6",
@@ -18,18 +18,18 @@
    }
   },
   "P2ROUD": {
-   "version": "0.8.5",
-   "note": "EPI steps can be switched off; the mask no longer cuts the object. BIDS images are now the right way up.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/p2roud-v0.8.5",
+   "version": "0.8.6",
+   "note": "Exported images now sit exactly on the scanner's pixel grid (moved half a pixel), every BIDS export goes into a new session, and the reconstruction parameters file records every setting and the engine used.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/p2roud-v0.8.6",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.8.5/P2ROUD-0.8.5-macOS-arm64.dmg",
-    "sha256": "546b12562199055cfc575672252a5beeb881f70a53a594814b4ad7df19dccc11",
-    "size": 143519232
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.8.6/P2ROUD-0.8.6-macOS-arm64.dmg",
+    "sha256": "04b8c26f50562a0ae36f38a792066ce97b8c7d22af48467f9725bd1316c8fe70",
+    "size": 144794624
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.8.5/P2ROUD-0.8.5-setup.exe",
-    "sha256": "b21d31ca826daa1fad732bb17b9d41e8d1a90912e4447fe238a3821ba89da0a9",
-    "size": 118096538
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.8.6/P2ROUD-0.8.6-setup.exe",
+    "sha256": "f55e271fea519d3e3c91508da76f93a3b58057abb562fd0f34abb3761253e05c",
+    "size": 118126135
    }
   },
   "T1mapp": {
