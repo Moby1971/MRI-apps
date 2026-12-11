@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-11T14:58:16Z",
+ "published": "2026-12-11T18:00:34Z",
  "apps": {
   "Retrospective": {
    "version": "0.8.6",
@@ -141,18 +141,18 @@
    }
   },
   "MAPapp": {
-   "version": "0.5.1",
-   "note": "BIDS images are now the right way up.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/mapapp-v0.5.1",
+   "version": "0.5.2",
+   "note": "EPI reconstruction with switchable steps, field maps from every SHIMapp version line up, and each BIDS export is a session of its own.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/mapapp-v0.5.2",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.5.1/MAPapp-0.5.1-macOS-arm64.dmg",
-    "sha256": "85b51ba5da6d599450c22e1211bda3ba0b5b843dc6156baf7773bd52c49499bf",
-    "size": 171557376
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.5.2/MAPapp-0.5.2-macOS-arm64.dmg",
+    "sha256": "79d0a7db18d9ff50b651fc6de1fb86c31a7f24288fe2834db5a2512311e28da3",
+    "size": 176253440
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.5.1/MAPapp-0.5.1-setup.exe",
-    "sha256": "308898ced07281d3f47f34d16f7a0808a2465040da8acaa96178b7a4d7249e88",
-    "size": 129486284
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.5.2/MAPapp-0.5.2-setup.exe",
+    "sha256": "1ac05640dc0926a2df84854f953845f4a35072b388dd978b5e4ff76d08bbda73",
+    "size": 129674739
    }
   }
  }
