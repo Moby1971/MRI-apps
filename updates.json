@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-11T18:00:34Z",
+ "published": "2026-12-11T18:03:32Z",
  "apps": {
   "Retrospective": {
    "version": "0.8.6",
@@ -96,18 +96,18 @@
    }
   },
   "SHIMapp": {
-   "version": "0.6.8",
-   "note": "Checks for updates every half hour.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/shimapp-v0.6.8",
+   "version": "0.6.9",
+   "note": "Field maps now line up exactly with the scanner's own images in other software.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/shimapp-v0.6.9",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/shimapp-v0.6.8/SHIMapp-0.6.8-macOS-arm64.dmg",
-    "sha256": "616c71d7bff023b9ba540c35bcfd806f722a9915d14d9f1d4da30c0790aa0495",
-    "size": 132180992
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/shimapp-v0.6.9/SHIMapp-0.6.9-macOS-arm64.dmg",
+    "sha256": "1fb957e69625b6079119e486d4155cf15e3c3e140539718abe2bce9a78bf9010",
+    "size": 132200448
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/shimapp-v0.6.8/SHIMapp-0.6.8-setup.exe",
-    "sha256": "a2a295a71e6f344f4bce69add9034eeedf624a824342cbbbca0dfb05ce1617c2",
-    "size": 108153287
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/shimapp-v0.6.9/SHIMapp-0.6.9-setup.exe",
+    "sha256": "2c62c84313fc62d72376d96a81d2a82b5b793a31c14fe3b85ace9cf369e4022e",
+    "size": 108154944
    }
   },
   "TRAJapp": {
