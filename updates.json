@@ -1,20 +1,20 @@
 {
  "format": 1,
- "published": "2026-12-11T05:03:51Z",
+ "published": "2026-12-11T10:54:05Z",
  "apps": {
   "Retrospective": {
-   "version": "0.8.5",
-   "note": "No scroll bars when the window fits the screen.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v0.8.5",
+   "version": "0.8.6",
+   "note": "The reconstruction parameters file now records every setting and the engine that ran, and is also saved beside NIfTI files and in flow GIF folders.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v0.8.6",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.8.5/Retrospective-0.8.5-macOS-arm64.dmg",
-    "sha256": "0f21015dbf6b8642c3157e2155f8a783c688f5669f2ebeb48d7dd194d5ec4ec5",
-    "size": 454533120
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.8.6/Retrospective-0.8.6-macOS-arm64.dmg",
+    "sha256": "565adfbae94379aad823893d23d2cddc61ab28248579b6c258a4bc1b18d0e395",
+    "size": 454568448
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.8.5/Retrospective-0.8.5-setup.exe",
-    "sha256": "38a13c9df2dd1b49c670ddd79efa9b90e6b3c26fa51f0196411e25c8763c828f",
-    "size": 377160485
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.8.6/Retrospective-0.8.6-setup.exe",
+    "sha256": "67120b7698e9e4457d1725b6d053e57b1d2a3ae472f32340596a23cbf28e17c3",
+    "size": 377216725
    }
   },
   "P2ROUD": {
