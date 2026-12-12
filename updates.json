@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-11T18:53:13Z",
+ "published": "2026-12-12T02:22:54Z",
  "apps": {
   "Retrospective": {
    "version": "0.8.7",
@@ -126,18 +126,18 @@
    }
   },
   "DATAapp": {
-   "version": "0.4.7",
-   "note": "MAPapp opens T1, T2 and ADC scans; the old apps are no longer offered.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/dataapp-v0.4.7",
+   "version": "0.4.8",
+   "note": "Flow scans are recognized as flow and offered to Retrospective and P2ROUD, and MRD files with a number after the scan name are read.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/dataapp-v0.4.8",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.4.7/DATAapp-0.4.7-macOS-arm64.dmg",
-    "sha256": "0545c76f901b2d8492afcead618934992e60467394927cf57dfd6817e3fa777c",
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.4.8/DATAapp-0.4.8-macOS-arm64.dmg",
+    "sha256": "d7b5d2211854b8a4acbc8258926ed1d7fab8460e8844e6a9a9b55e05a4051285",
     "size": 86575616
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.4.7/DATAapp-0.4.7-setup.exe",
-    "sha256": "dea30de030c095b9ac454a2b663028f59a689863527a85c9956c99168661000f",
-    "size": 79812754
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.4.8/DATAapp-0.4.8-setup.exe",
+    "sha256": "a3ad5d3bfe35fc4d7f9bf2a5c796f2197858b5e6e188ee2e626e6b7bd7f6a0ab",
+    "size": 79812502
    }
   },
   "MAPapp": {
