@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-12T12:52:45Z",
+ "published": "2026-12-12T13:04:35Z",
  "apps": {
   "Retrospective": {
    "version": "0.8.8",
@@ -81,18 +81,18 @@
    }
   },
   "DSCmapp": {
-   "version": "0.4.1",
-   "note": "No scroll bars when the window fits the screen.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/dscmapp-v0.4.1",
+   "version": "0.4.2",
+   "note": "Opens a scan folder with one series directly.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/dscmapp-v0.4.2",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dscmapp-v0.4.1/DSCmapp-0.4.1-macOS-arm64.dmg",
-    "sha256": "a172f49bbc1f4a01a1204e10e507836082fcc68ac96e156c4a88fbf0f71ad924",
-    "size": 102816768
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dscmapp-v0.4.2/DSCmapp-0.4.2-macOS-arm64.dmg",
+    "sha256": "121cb7c5c801a62e8855ba4e168ab123e9aecb73eec63f829f80d7fb70214057",
+    "size": 102826496
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dscmapp-v0.4.1/DSCmapp-0.4.1-setup.exe",
-    "sha256": "8e4cd0d64f49ef719334b89a8c01510f712a66510ae010713dd0824412cbd0db",
-    "size": 78745194
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dscmapp-v0.4.2/DSCmapp-0.4.2-setup.exe",
+    "sha256": "eb63e718c0e0fc24796948bb5aaf8e2d2bc9f7659b8d6590390654c94ccf9c00",
+    "size": 78738261
    }
   },
   "SHIMapp": {
