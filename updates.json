@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-12T12:35:55Z",
+ "published": "2026-12-12T12:52:45Z",
  "apps": {
   "Retrospective": {
    "version": "0.8.8",
@@ -126,18 +126,18 @@
    }
   },
   "DATAapp": {
-   "version": "0.4.8",
-   "note": "Flow scans are recognized as flow and offered to Retrospective and P2ROUD, and MRD files with a number after the scan name are read.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/dataapp-v0.4.8",
+   "version": "0.4.9",
+   "note": "Tumor scans are labeled 'tumor' (searching 'tumour' still finds them), with US spelling throughout.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/dataapp-v0.4.9",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.4.8/DATAapp-0.4.8-macOS-arm64.dmg",
-    "sha256": "d7b5d2211854b8a4acbc8258926ed1d7fab8460e8844e6a9a9b55e05a4051285",
-    "size": 86575616
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.4.9/DATAapp-0.4.9-macOS-arm64.dmg",
+    "sha256": "e6e866e3b275766a45e5268e976e2f6c55144530395a5917a0a230826c9fd068",
+    "size": 86592000
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.4.8/DATAapp-0.4.8-setup.exe",
-    "sha256": "a3ad5d3bfe35fc4d7f9bf2a5c796f2197858b5e6e188ee2e626e6b7bd7f6a0ab",
-    "size": 79812502
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.4.9/DATAapp-0.4.9-setup.exe",
+    "sha256": "25dd3171fd5277de730a79ffee2a8e6b211af0609415d3608e59f3f52223ed8f",
+    "size": 79820856
    }
   },
   "MAPapp": {
