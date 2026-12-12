@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-12T02:22:54Z",
+ "published": "2026-12-12T10:57:47Z",
  "apps": {
   "Retrospective": {
    "version": "0.8.7",
@@ -18,18 +18,18 @@
    }
   },
   "P2ROUD": {
-   "version": "0.8.8",
-   "note": "Flow scans export to MRD with every velocity encoding as its own echo, so the scanner software lists all repetitions and shows magnitude and phase-difference images.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/p2roud-v0.8.8",
+   "version": "0.8.9",
+   "note": "A command-line appendix in the manual lists every option, the command line gets new EPI options, and DICOM export on the scanner PC is fixed.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/p2roud-v0.8.9",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.8.8/P2ROUD-0.8.8-macOS-arm64.dmg",
-    "sha256": "a98bd1bb6774110bcd3bdae2585fea1828a9919b553558ec40f5cf88193d79e5",
-    "size": 144753664
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.8.9/P2ROUD-0.8.9-macOS-arm64.dmg",
+    "sha256": "c1cf3f542463954de4dad306f071607e750147e74ca2358469553be15674178e",
+    "size": 144914432
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.8.8/P2ROUD-0.8.8-setup.exe",
-    "sha256": "9ce47f0b7d810d1893527b21cfa53fd70c8ed54a4d7b691ba58a002779a23742",
-    "size": 118134980
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.8.9/P2ROUD-0.8.9-setup.exe",
+    "sha256": "5d8f8b383905a72c39c148bc5589c07acbc02fcbaa05ed9333c0825800e5ab81",
+    "size": 118246905
    }
   },
   "T1mapp": {
