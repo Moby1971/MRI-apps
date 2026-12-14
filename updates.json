@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-14T11:43:51Z",
+ "published": "2026-12-14T13:54:57Z",
  "apps": {
   "Retrospective": {
    "version": "0.8.8",
@@ -141,18 +141,18 @@
    }
   },
   "MAPapp": {
-   "version": "0.5.3",
-   "note": "Clear messages for ZTE and flow scans.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/mapapp-v0.5.3",
+   "version": "0.5.4",
+   "note": "Drag and drop of a scan onto the window; messages appear while the app works, also in DATAapp's exam log.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/mapapp-v0.5.4",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.5.3/MAPapp-0.5.3-macOS-arm64.dmg",
-    "sha256": "0b7918f361a36992300c0ed75435e02ecec69381c22b882a39802373292da2fd",
-    "size": 176275968
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.5.4/MAPapp-0.5.4-macOS-arm64.dmg",
+    "sha256": "2554eede594bafcebe6ddb4cb14ee849b0ac55fb1b930e1499d88764f9f877cc",
+    "size": 176326656
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.5.3/MAPapp-0.5.3-setup.exe",
-    "sha256": "46e66844276aa3c17c2c3e725c72120b12738e1a2fcd62acdea2b2e30a651bb1",
-    "size": 129685121
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.5.4/MAPapp-0.5.4-setup.exe",
+    "sha256": "679cc5d3c970a2b5187c5f19e1fee45b9640648c8fd845c1db59e0331abe5da9",
+    "size": 129688152
    }
   }
  }
