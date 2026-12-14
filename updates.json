@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-14T09:54:32Z",
+ "published": "2026-12-14T11:43:51Z",
  "apps": {
   "Retrospective": {
    "version": "0.8.8",
@@ -126,18 +126,18 @@
    }
   },
   "DATAapp": {
-   "version": "0.5.0",
-   "note": "Reconstruct a whole exam with one button; system trend of the scanner's frequency in the export.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/dataapp-v0.5.0",
+   "version": "0.5.1",
+   "note": "Compressed sensing for scans with a non-regular k-space table.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/dataapp-v0.5.1",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.5.0/DATAapp-0.5.0-macOS-arm64.dmg",
-    "sha256": "cc3227ba057856bb5e670aa0dc5e6637691dd6f5f8743c09aec0984c5d1bfba8",
-    "size": 86994432
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.5.1/DATAapp-0.5.1-macOS-arm64.dmg",
+    "sha256": "d16c492f3b8daf4391b8a09313c1dfc2e936bc32308edbe9fe44069f86ab2419",
+    "size": 86993408
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.5.0/DATAapp-0.5.0-setup.exe",
-    "sha256": "44cc42c481340404e53b343fb76018c034d288819753b3460c9aa03eb76d748c",
-    "size": 80071813
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.5.1/DATAapp-0.5.1-setup.exe",
+    "sha256": "2ad8730d92cb7c36558a936c26a1b41a51b0d33d35b925b1f0eb2a7819c24b6e",
+    "size": 80081398
    }
   },
   "MAPapp": {
