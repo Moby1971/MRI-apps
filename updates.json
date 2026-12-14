@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-14T13:54:57Z",
+ "published": "2026-12-14T13:57:51Z",
  "apps": {
   "Retrospective": {
    "version": "0.8.8",
@@ -18,18 +18,18 @@
    }
   },
   "P2ROUD": {
-   "version": "0.9.0",
-   "note": "Faster MIP display and rotation; new MIP controls (Tilt and Turn sliders, Rotate button, drag to turn); MIP export as animated GIF.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/p2roud-v0.9.0",
+   "version": "0.9.1",
+   "note": "Drag and drop of a scan onto the window; messages appear while the app works, also in DATAapp's exam log.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/p2roud-v0.9.1",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.9.0/P2ROUD-0.9.0-macOS-arm64.dmg",
-    "sha256": "2c580a3789a82ee3da191640b6d9c82eec98245e2d6b61528047502f9ffd7556",
-    "size": 144991232
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.9.1/P2ROUD-0.9.1-macOS-arm64.dmg",
+    "sha256": "8961d61edb521cd1b6e726708d6275b60a83f80e79c48fec1689ce5b5086405e",
+    "size": 145049088
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.9.0/P2ROUD-0.9.0-setup.exe",
-    "sha256": "723eba93fed4d8aa942424b5d8068430d6226a63addcffebf279bc1b1289debe",
-    "size": 118267050
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.9.1/P2ROUD-0.9.1-setup.exe",
+    "sha256": "2312e26a631e62ef08169ef4948fc3163c5953afdad8e1287676f77fc9034c2e",
+    "size": 118287531
    }
   },
   "T1mapp": {
