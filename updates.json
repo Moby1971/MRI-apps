@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-14T15:33:36Z",
+ "published": "2026-12-14T15:35:51Z",
  "apps": {
   "Retrospective": {
    "version": "0.8.8",
@@ -111,18 +111,18 @@
    }
   },
   "TRAJapp": {
-   "version": "0.3.8",
-   "note": "Text fixes.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/trajapp-v0.3.8",
+   "version": "0.3.9",
+   "note": "Drag and drop of a LUT file onto the window.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/trajapp-v0.3.9",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/trajapp-v0.3.8/TRAJapp-0.3.8-macOS-arm64.dmg",
-    "sha256": "d9249bd18a38e519f8d8702da591ce213a1e9341cc207523d861835ff93643ee",
-    "size": 77146112
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/trajapp-v0.3.9/TRAJapp-0.3.9-macOS-arm64.dmg",
+    "sha256": "33955677ed89f140d71f772d2a79348560da94e4358f2684b7b0d0594743091d",
+    "size": 77172224
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/trajapp-v0.3.8/TRAJapp-0.3.8-setup.exe",
-    "sha256": "7082c7f3ba830c9942e639b0f77e0f3f7c6d60c1abffa390e4ae3d1654dd921e",
-    "size": 69950402
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/trajapp-v0.3.9/TRAJapp-0.3.9-setup.exe",
+    "sha256": "a1f86ac07718edf4b3796639c4af42544a4d93e341091917ed582995caaf67b4",
+    "size": 69948150
    }
   },
   "DATAapp": {
