@@ -1,20 +1,20 @@
 {
  "format": 1,
- "published": "2026-12-14T15:35:51Z",
+ "published": "2026-12-14T20:19:10Z",
  "apps": {
   "Retrospective": {
-   "version": "0.8.8",
-   "note": "Command line appendix added and a DICOM export fix.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v0.8.8",
+   "version": "0.8.9",
+   "note": "Flow analysis tab (outlines, flow and velocity table and plot, export); dynamics for flow scans; ▲/▼ buttons for frames and slices; drag and drop of a scan onto the window; messages appear while the app works.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v0.8.9",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.8.8/Retrospective-0.8.8-macOS-arm64.dmg",
-    "sha256": "99e1939ea27cfb673175fd447e452d72a23d0b09e04f20affba26ed257e59c8d",
-    "size": 454694912
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.8.9/Retrospective-0.8.9-macOS-arm64.dmg",
+    "sha256": "4bf7e2f85d43bd53cd40cfbffe45a838692c07d8d371cfc1bd7fb014344d4b36",
+    "size": 455572480
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.8.8/Retrospective-0.8.8-setup.exe",
-    "sha256": "b37935c6819ae69cb64f0800c126c3c794f46d0d982c1e5a24c65ab77e0b61b9",
-    "size": 377176074
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.8.9/Retrospective-0.8.9-setup.exe",
+    "sha256": "2dff454a2797c19fb06b66f5e8285d0c168c28b48674ae2aabf39088e594ca64",
+    "size": 377585754
    }
   },
   "P2ROUD": {
