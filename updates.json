@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-13T08:43:27Z",
+ "published": "2026-12-14T08:13:02Z",
  "apps": {
   "Retrospective": {
    "version": "0.8.8",
@@ -96,18 +96,18 @@
    }
   },
   "SHIMapp": {
-   "version": "0.7.0",
-   "note": "A DICOM export fix.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/shimapp-v0.7.0",
+   "version": "0.7.1",
+   "note": "Gradient sets: a separate calibration and settings per gradient insert; drag and drop of a scan.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/shimapp-v0.7.1",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/shimapp-v0.7.0/SHIMapp-0.7.0-macOS-arm64.dmg",
-    "sha256": "bfb47ba7898bb764774643ce76f52191dc426711f38e492b88a9ce39a415c416",
-    "size": 132235264
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/shimapp-v0.7.1/SHIMapp-0.7.1-macOS-arm64.dmg",
+    "sha256": "48e79f1efd632d700f6d859086894f939478db3f8e45ddc605314fe545d31100",
+    "size": 132371456
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/shimapp-v0.7.0/SHIMapp-0.7.0-setup.exe",
-    "sha256": "d77da5cd9fe8ddd8f2ccd77bd803cd55d795af747b78ecb9c13e97551d6b06ba",
-    "size": 108154150
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/shimapp-v0.7.1/SHIMapp-0.7.1-setup.exe",
+    "sha256": "03a0d71dca4abc2587690c848e6a958c4fc4b7c802d78e2d159ca735c1f2ce4f",
+    "size": 108271262
    }
   },
   "TRAJapp": {
