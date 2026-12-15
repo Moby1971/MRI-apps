@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-15T15:39:03Z",
+ "published": "2026-12-15T15:41:13Z",
  "apps": {
   "Retrospective": {
    "version": "0.9.0",
@@ -111,18 +111,18 @@
    }
   },
   "TRAJapp": {
-   "version": "0.3.9",
-   "note": "Drag and drop of a LUT file onto the window.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/trajapp-v0.3.9",
+   "version": "0.4.0",
+   "note": "ZTE loop spoke tables and a WASPI option for ZTE tables; file and folder dialogs centered over the window on Windows. Safer automatic updates on Windows; only one window of the app runs at a time.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/trajapp-v0.4.0",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/trajapp-v0.3.9/TRAJapp-0.3.9-macOS-arm64.dmg",
-    "sha256": "33955677ed89f140d71f772d2a79348560da94e4358f2684b7b0d0594743091d",
-    "size": 77172224
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/trajapp-v0.4.0/TRAJapp-0.4.0-macOS-arm64.dmg",
+    "sha256": "0da125186d1ca76237ca2a3c21aa09454995f594671b0b852aad913fe30fbe41",
+    "size": 77343744
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/trajapp-v0.3.9/TRAJapp-0.3.9-setup.exe",
-    "sha256": "a1f86ac07718edf4b3796639c4af42544a4d93e341091917ed582995caaf67b4",
-    "size": 69948150
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/trajapp-v0.4.0/TRAJapp-0.4.0-setup.exe",
+    "sha256": "2060a24cc30dff7037ba5ed05c78ec7048eae2d6f515ea4d5052fe8e7cd37b15",
+    "size": 70054059
    }
   },
   "DATAapp": {
