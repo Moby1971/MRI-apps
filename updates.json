@@ -1,20 +1,20 @@
 {
  "format": 1,
- "published": "2026-12-15T15:33:23Z",
+ "published": "2026-12-15T15:36:36Z",
  "apps": {
   "Retrospective": {
-   "version": "0.8.9",
-   "note": "Flow analysis tab (outlines, flow and velocity table and plot, export); dynamics for flow scans; ▲/▼ buttons for frames and slices; drag and drop of a scan onto the window; messages appear while the app works.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v0.8.9",
+   "version": "0.9.0",
+   "note": "Reconstructs ZTE scans with WASPI spoke tables, with a check box to reconstruct with or without the WASPI spokes; file and folder dialogs centered over the window on Windows. Safer automatic updates on Windows; only one window of the app runs at a time.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v0.9.0",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.8.9/Retrospective-0.8.9-macOS-arm64.dmg",
-    "sha256": "4bf7e2f85d43bd53cd40cfbffe45a838692c07d8d371cfc1bd7fb014344d4b36",
-    "size": 455572480
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.9.0/Retrospective-0.9.0-macOS-arm64.dmg",
+    "sha256": "3e93cef57c5fa8def433ec97c5542ea0199e92bffe47c743f432e02eb6fd4a2f",
+    "size": 455702016
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.8.9/Retrospective-0.8.9-setup.exe",
-    "sha256": "2dff454a2797c19fb06b66f5e8285d0c168c28b48674ae2aabf39088e594ca64",
-    "size": 377585754
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.9.0/Retrospective-0.9.0-setup.exe",
+    "sha256": "c0af53d316854d81a70e3bc9b83a510b7c6beb6bda7b714ecb9b2fc1a79b1420",
+    "size": 377737322
    }
   },
   "P2ROUD": {
