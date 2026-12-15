@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-14T20:19:10Z",
+ "published": "2026-12-15T07:47:42Z",
  "apps": {
   "Retrospective": {
    "version": "0.8.9",
@@ -141,18 +141,18 @@
    }
   },
   "MAPapp": {
-   "version": "0.5.4",
-   "note": "Drag and drop of a scan onto the window; messages appear while the app works, also in DATAapp's exam log.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/mapapp-v0.5.4",
+   "version": "0.5.5",
+   "note": "Brain atlas: a map export with the brain as fit region also gives the brain's regions (mouse and rat, with the rat's detailed SIGMA regions), a table of the maps per region and labels for ITK-SNAP.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/mapapp-v0.5.5",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.5.4/MAPapp-0.5.4-macOS-arm64.dmg",
-    "sha256": "2554eede594bafcebe6ddb4cb14ee849b0ac55fb1b930e1499d88764f9f877cc",
-    "size": 176326656
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.5.5/MAPapp-0.5.5-macOS-arm64.dmg",
+    "sha256": "d56fd9e5e8c300666e51f770e12feb247c8a6ad8a833c4d6b12d5519097a204d",
+    "size": 176665088
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.5.4/MAPapp-0.5.4-setup.exe",
-    "sha256": "679cc5d3c970a2b5187c5f19e1fee45b9640648c8fd845c1db59e0331abe5da9",
-    "size": 129688152
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.5.5/MAPapp-0.5.5-setup.exe",
+    "sha256": "e25f89f09c03269d09dd981766471a0beb9e219116baf7b4a7a85686435ba0cc",
+    "size": 129951903
    }
   }
  }
