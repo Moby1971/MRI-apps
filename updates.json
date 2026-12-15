@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-15T15:41:13Z",
+ "published": "2026-12-15T15:43:29Z",
  "apps": {
   "Retrospective": {
    "version": "0.9.0",
@@ -81,18 +81,18 @@
    }
   },
   "DSCmapp": {
-   "version": "0.4.3",
-   "note": "Drag and drop of a scan onto the window.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/dscmapp-v0.4.3",
+   "version": "0.4.4",
+   "note": "File and folder dialogs centered over the window on Windows. Safer automatic updates on Windows; only one window of the app runs at a time.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/dscmapp-v0.4.4",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dscmapp-v0.4.3/DSCmapp-0.4.3-macOS-arm64.dmg",
-    "sha256": "9120ed3b902309976f0ae276c55fa3274dee44dd239c8a2ededa873d6a7088f0",
-    "size": 102846464
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dscmapp-v0.4.4/DSCmapp-0.4.4-macOS-arm64.dmg",
+    "sha256": "95a3ea71b90e2040a460eb2369f265d2179a5d3c53e39e4222a50fa453e17871",
+    "size": 102934016
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dscmapp-v0.4.3/DSCmapp-0.4.3-setup.exe",
-    "sha256": "86bafc1384b6b9cd0c0df444671452e6ed9e7b6ca4aeef575cd4f95c37456234",
-    "size": 78755294
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dscmapp-v0.4.4/DSCmapp-0.4.4-setup.exe",
+    "sha256": "8ff37a9fe925edba3de4180c4f44bd6a1fc7c9fe4b98249d441d38dfbe2a3787",
+    "size": 78796178
    }
   },
   "SHIMapp": {
