@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-15T15:36:36Z",
+ "published": "2026-12-15T15:39:03Z",
  "apps": {
   "Retrospective": {
    "version": "0.9.0",
@@ -18,18 +18,18 @@
    }
   },
   "P2ROUD": {
-   "version": "0.9.1",
-   "note": "Drag and drop of a scan onto the window; messages appear while the app works, also in DATAapp's exam log.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/p2roud-v0.9.1",
+   "version": "0.9.2",
+   "note": "Reconstructs ZTE scans with WASPI spoke tables, with a check box to reconstruct with or without the WASPI spokes; file and folder dialogs centered over the window on Windows. Safer automatic updates on Windows; only one window of the app runs at a time.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/p2roud-v0.9.2",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.9.1/P2ROUD-0.9.1-macOS-arm64.dmg",
-    "sha256": "8961d61edb521cd1b6e726708d6275b60a83f80e79c48fec1689ce5b5086405e",
-    "size": 145049088
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.9.2/P2ROUD-0.9.2-macOS-arm64.dmg",
+    "sha256": "b628bb417fcd6084030f8463ce6157665c48571ecbaf2e13784a5c774ae96bd0",
+    "size": 145167360
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.9.1/P2ROUD-0.9.1-setup.exe",
-    "sha256": "2312e26a631e62ef08169ef4948fc3163c5953afdad8e1287676f77fc9034c2e",
-    "size": 118287531
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.9.2/P2ROUD-0.9.2-setup.exe",
+    "sha256": "b369f8856833ebc58beabc535fad5e4c99c798915b34b3df2481d7deb98f0368",
+    "size": 118370411
    }
   },
   "T1mapp": {
