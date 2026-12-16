@@ -1,20 +1,20 @@
 {
  "format": 1,
- "published": "2026-12-16T08:27:00Z",
+ "published": "2026-12-16T08:39:15Z",
  "apps": {
   "Retrospective": {
-   "version": "0.9.1",
-   "note": "The deep learning reconstruction takes any number of frames, with the same images; ZTE reconstructions about 6 times faster with half the memory (equally sharp, slightly different images), and 3D UTE about 20 % faster; ZTE and 3D UTE scans take as many frames as fit in memory; the app warns before reconstructions of 10 minutes or more.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v0.9.1",
+   "version": "0.9.2",
+   "note": "Progress bar and time estimates of ZTE reconstructions improved.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v0.9.2",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.9.1/Retrospective-0.9.1-macOS-arm64.dmg",
-    "sha256": "124dc5a4bc1be3a828b0d9815489af483db1b4ee1ea4febce2420c62f1417bbc",
-    "size": 455837696
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.9.2/Retrospective-0.9.2-macOS-arm64.dmg",
+    "sha256": "b02b44c128757feb945f2a20863a4cfe070c1ce1e9a8aaa64db3bc66abb47a67",
+    "size": 455782912
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.9.1/Retrospective-0.9.1-setup.exe",
-    "sha256": "860bcc6437ac560bda65a387002a0e836fd78adc9923f8498ff1d0308daef784",
-    "size": 377716622
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.9.2/Retrospective-0.9.2-setup.exe",
+    "sha256": "c2f3cbf6fa1f9c2cb4e6e55460119f6898324e3cbb092c345fd67ba8bf371f35",
+    "size": 377759435
    }
   },
   "P2ROUD": {
