@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-15T15:48:06Z",
+ "published": "2026-12-16T04:07:34Z",
  "apps": {
   "Retrospective": {
    "version": "0.9.0",
@@ -18,18 +18,18 @@
    }
   },
   "P2ROUD": {
-   "version": "0.9.2",
-   "note": "Reconstructs ZTE scans with WASPI spoke tables, with a check box to reconstruct with or without the WASPI spokes; file and folder dialogs centered over the window on Windows. Safer automatic updates on Windows; only one window of the app runs at a time.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/p2roud-v0.9.2",
+   "version": "0.9.3",
+   "note": "ZTE and UTE reconstructions need much less memory; ZTE is faster, and with compressed sensing about 3 times faster, with less background haze; the app says how long a 3D reconstruction will take and warns before one of 10 minutes or more.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/p2roud-v0.9.3",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.9.2/P2ROUD-0.9.2-macOS-arm64.dmg",
-    "sha256": "b628bb417fcd6084030f8463ce6157665c48571ecbaf2e13784a5c774ae96bd0",
-    "size": 145167360
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.9.3/P2ROUD-0.9.3-macOS-arm64.dmg",
+    "sha256": "9e2c6cdc9f7c0609f46c9ddfa384dc74cb6d84f967372001024c92e8c310427c",
+    "size": 145320448
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.9.2/P2ROUD-0.9.2-setup.exe",
-    "sha256": "b369f8856833ebc58beabc535fad5e4c99c798915b34b3df2481d7deb98f0368",
-    "size": 118370411
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.9.3/P2ROUD-0.9.3-setup.exe",
+    "sha256": "84c1047c28a990252cd91037dc024cb56df87b3de9716f1d268dc1e93a7146f7",
+    "size": 118415205
    }
   },
   "T1mapp": {
