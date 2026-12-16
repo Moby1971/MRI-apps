@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-16T05:10:56Z",
+ "published": "2026-12-16T08:27:00Z",
  "apps": {
   "Retrospective": {
    "version": "0.9.1",
@@ -18,18 +18,18 @@
    }
   },
   "P2ROUD": {
-   "version": "0.9.3",
-   "note": "ZTE and UTE reconstructions need much less memory; ZTE is faster, and with compressed sensing about 3 times faster, with less background haze; the app says how long a 3D reconstruction will take and warns before one of 10 minutes or more.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/p2roud-v0.9.3",
+   "version": "0.9.4",
+   "note": "Progress bar and time estimates of ZTE and UTE reconstructions improved.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/p2roud-v0.9.4",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.9.3/P2ROUD-0.9.3-macOS-arm64.dmg",
-    "sha256": "9e2c6cdc9f7c0609f46c9ddfa384dc74cb6d84f967372001024c92e8c310427c",
-    "size": 145320448
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.9.4/P2ROUD-0.9.4-macOS-arm64.dmg",
+    "sha256": "9885118ceeac0ab0b35a5fc5d776825a5de7ccc8da767ed664bff7dc32022f89",
+    "size": 145278464
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.9.3/P2ROUD-0.9.3-setup.exe",
-    "sha256": "84c1047c28a990252cd91037dc024cb56df87b3de9716f1d268dc1e93a7146f7",
-    "size": 118415205
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.9.4/P2ROUD-0.9.4-setup.exe",
+    "sha256": "60d805321cd080c5975cf405b6b178863bafc1acd0ff469fc9a2d56a82a3e551",
+    "size": 118420658
    }
   },
   "T1mapp": {
