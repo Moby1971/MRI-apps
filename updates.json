@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-21T05:31:32Z",
+ "published": "2026-12-21T05:33:36Z",
  "apps": {
   "Retrospective": {
    "version": "0.9.4",
@@ -126,18 +126,18 @@
    }
   },
   "DATAapp": {
-   "version": "0.5.2",
-   "note": "File and folder dialogs centered over the window on Windows. Safer automatic updates on Windows; only one window of the app runs at a time.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/dataapp-v0.5.2",
+   "version": "0.5.3",
+   "note": "More reliable on Windows; more scanner formats.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/dataapp-v0.5.3",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.5.2/DATAapp-0.5.2-macOS-arm64.dmg",
-    "sha256": "cbf1eb4301c2f25c0c5651ecf01b8b537696aa9de0ecd2615adb9e77c7bef311",
-    "size": 87088640
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.5.3/DATAapp-0.5.3-macOS-arm64.dmg",
+    "sha256": "5d1daf61227fe849bdd36e1f8f6e3db234ab565418c2f3751a63d647353882e2",
+    "size": 87585280
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.5.2/DATAapp-0.5.2-setup.exe",
-    "sha256": "42417ee681c1513ab01476ede96377ff8dd44a894841715ac8a286b07ff796aa",
-    "size": 80128134
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.5.3/DATAapp-0.5.3-setup.exe",
+    "sha256": "cb89042c9669c671ea843c22ad1f5891b25fd3a9e6b7bc9c6d16991776b6f4a0",
+    "size": 80355031
    }
   },
   "MAPapp": {
