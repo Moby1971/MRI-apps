@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-16T15:27:03Z",
+ "published": "2026-12-21T04:29:11Z",
  "apps": {
   "Retrospective": {
    "version": "0.9.3",
@@ -141,18 +141,18 @@
    }
   },
   "MAPapp": {
-   "version": "0.5.6",
-   "note": "The command line finds the brain and exports its regions (--brain), as the window does; a scan without a mouse or rat brain, such as a phantom, now gives \"no brain was found\"; file and folder dialogs centered over the window on Windows. Safer automatic updates on Windows; only one window of the app runs at a time.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/mapapp-v0.5.6",
+   "version": "0.5.7",
+   "note": "B1 maps from AFI scans; B1 and field maps in the CEST fit.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/mapapp-v0.5.7",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.5.6/MAPapp-0.5.6-macOS-arm64.dmg",
-    "sha256": "cc760394a5efd487d6f071450bb57e7a0329cf68183e42414c1cbfcecfc6bfc3",
-    "size": 176803840
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.5.7/MAPapp-0.5.7-macOS-arm64.dmg",
+    "sha256": "02e542197542d3b025a69113d386ee447cf46d9dd4714854582278fed784e329",
+    "size": 177951744
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.5.6/MAPapp-0.5.6-setup.exe",
-    "sha256": "80e85be8d4e81864803793184ba896a201537c8ae4725a68abd5f10926daf5b5",
-    "size": 130035523
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.5.7/MAPapp-0.5.7-setup.exe",
+    "sha256": "7676db26652455c4aea98983d6d2887bacc44e022da56c67d34985cf5b9c28b2",
+    "size": 130618988
    }
   }
  }
