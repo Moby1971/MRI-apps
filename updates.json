@@ -1,20 +1,20 @@
 {
  "format": 1,
- "published": "2026-12-21T05:28:38Z",
+ "published": "2026-12-21T05:31:32Z",
  "apps": {
   "Retrospective": {
-   "version": "0.9.3",
-   "note": "The ZTE time estimate now takes the graphics card's memory into account.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v0.9.3",
+   "version": "0.9.4",
+   "note": "Methods text in every export; partial-Fourier reconstruction; more scanner formats.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v0.9.4",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.9.3/Retrospective-0.9.3-macOS-arm64.dmg",
-    "sha256": "554204141185c7b4742509f9b6b254883fcbd622314cc08e17f78c96d9f0de26",
-    "size": 455863808
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.9.4/Retrospective-0.9.4-macOS-arm64.dmg",
+    "sha256": "ccdcb6843da4619182a86a97c76c6d5d02edeb28c9dcb373fb028994fb090022",
+    "size": 456436224
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.9.3/Retrospective-0.9.3-setup.exe",
-    "sha256": "508669cad66fcd357cd244e0565877a984c58db3c83c74375e0248cf8afde879",
-    "size": 377842859
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.9.4/Retrospective-0.9.4-setup.exe",
+    "sha256": "411886cf56c8f4e3e1df665488000b3b912e796d8ad1c93b39d734bdcfb25bc6",
+    "size": 378039375
    }
   },
   "P2ROUD": {
