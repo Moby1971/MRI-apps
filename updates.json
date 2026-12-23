@@ -1,20 +1,20 @@
 {
  "format": 1,
- "published": "2026-12-23T12:50:56Z",
+ "published": "2026-12-23T12:51:53Z",
  "apps": {
   "Retrospective": {
-   "version": "0.9.4",
-   "note": "Methods text in every export; partial-Fourier reconstruction; more scanner formats.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v0.9.4",
+   "version": "0.9.5",
+   "note": "Correct echo times for 3D fast spin echo scans.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v0.9.5",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.9.4/Retrospective-0.9.4-macOS-arm64.dmg",
-    "sha256": "ccdcb6843da4619182a86a97c76c6d5d02edeb28c9dcb373fb028994fb090022",
-    "size": 456436224
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.9.5/Retrospective-0.9.5-macOS-arm64.dmg",
+    "sha256": "e019876442f566560311b849c3195041e71db0018cf77d77dd7db958ad36e356",
+    "size": 457221120
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.9.4/Retrospective-0.9.4-setup.exe",
-    "sha256": "411886cf56c8f4e3e1df665488000b3b912e796d8ad1c93b39d734bdcfb25bc6",
-    "size": 378039375
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.9.5/Retrospective-0.9.5-setup.exe",
+    "sha256": "616e845484ec94b21e4f62a429216dafe7463be3947128cf0587b18ec98794bd",
+    "size": 378396406
    }
   },
   "P2ROUD": {
