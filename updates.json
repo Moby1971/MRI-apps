@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-23T12:50:11Z",
+ "published": "2026-12-23T12:50:56Z",
  "apps": {
   "Retrospective": {
    "version": "0.9.4",
@@ -18,18 +18,18 @@
    }
   },
   "P2ROUD": {
-   "version": "0.9.5",
-   "note": "Timing diagram export; partial-Fourier reconstruction; more scanner formats.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/p2roud-v0.9.5",
+   "version": "0.9.6",
+   "note": "Correct echo times for 3D fast spin echo scans; .bval files fixed on Windows.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/p2roud-v0.9.6",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.9.5/P2ROUD-0.9.5-macOS-arm64.dmg",
-    "sha256": "453ecb760eb3c20befb030193e5bd8932f8703cdb252586481c8b8b32c1ce8f9",
-    "size": 146126336
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.9.6/P2ROUD-0.9.6-macOS-arm64.dmg",
+    "sha256": "9df7b1da3f411a4de2dfc92cf6b709366cf8e383d168bd1ef6da9e235322af81",
+    "size": 146409472
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.9.5/P2ROUD-0.9.5-setup.exe",
-    "sha256": "546251c04e3d38a111b78f20365dd4676a31bf25372b804c8573f89ec6ca24b4",
-    "size": 118840112
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.9.6/P2ROUD-0.9.6-setup.exe",
+    "sha256": "69e1e19b48ef26c314cc2c670c11f971880f5ff5f9e13a665a27704ae9857e22",
+    "size": 118995795
    }
   },
   "T1mapp": {
