@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-23T14:30:07Z",
+ "published": "2026-12-25T12:04:46Z",
  "apps": {
   "Retrospective": {
    "version": "0.9.5",
@@ -126,18 +126,18 @@
    }
   },
   "DATAapp": {
-   "version": "0.5.4",
-   "note": "Correct echo times for 3D fast spin echo scans.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/dataapp-v0.5.4",
+   "version": "0.5.5",
+   "note": "More reliable on network drives; backups leave copies changed at the destination as they are.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/dataapp-v0.5.5",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.5.4/DATAapp-0.5.4-macOS-arm64.dmg",
-    "sha256": "ffb664294ce320c4d02b986d14feaa9e72d66f425723f08ae45ad5df82f72e06",
-    "size": 87591936
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.5.5/DATAapp-0.5.5-macOS-arm64.dmg",
+    "sha256": "82b54485ffce19b139942bfdeadb6a92432d9b5f492fcb0f600b8fb982d51233",
+    "size": 87599616
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.5.4/DATAapp-0.5.4-setup.exe",
-    "sha256": "e10a58fabfe557be5e86190c6cd484bdb26fd15210dbd8043f84c81a132d4840",
-    "size": 80354866
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.5.5/DATAapp-0.5.5-setup.exe",
+    "sha256": "90e1046ad7edc363e120c2ad2642662e4e1d057f17c218400e4339018ff615dd",
+    "size": 80364417
    }
   },
   "MAPapp": {
