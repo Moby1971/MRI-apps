@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-29T06:08:23Z",
+ "published": "2026-12-29T07:26:56Z",
  "apps": {
   "Retrospective": {
    "version": "0.9.6",
@@ -141,18 +141,18 @@
    }
   },
   "MAPapp": {
-   "version": "0.5.8",
-   "note": "Brain region tables leave out failed fits and add robust values; .bval files fixed on Windows.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/mapapp-v0.5.8",
+   "version": "0.5.9",
+   "note": "T1 mapping from one inversion-recovery scan; model-based fits for undersampled scans; flip-angle correction with an AFI scan; median values in the tables.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/mapapp-v0.5.9",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.5.8/MAPapp-0.5.8-macOS-arm64.dmg",
-    "sha256": "082ee33263e2ca6ee8070b68e4d580574d6ae316208b3f8e14bafbe156e1f42f",
-    "size": 178509312
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.5.9/MAPapp-0.5.9-macOS-arm64.dmg",
+    "sha256": "9ada246c813ea2237090fa1323141aaab4b3bcfb131471683d3ab332d0c43deb",
+    "size": 180862464
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.5.8/MAPapp-0.5.8-setup.exe",
-    "sha256": "47905d87d409b782fc4322df90a001e444db7a4f3b6eb39f9b462e3987144993",
-    "size": 130857195
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.5.9/MAPapp-0.5.9-setup.exe",
+    "sha256": "90392a8fdb79fb4a2ab764035b62b876bac72bd636fd3974754702c1d849cfd4",
+    "size": 132021560
    }
   }
  }
