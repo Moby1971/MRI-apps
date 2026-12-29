@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-29T12:09:30Z",
+ "published": "2026-12-29T13:14:42Z",
  "apps": {
   "Retrospective": {
    "version": "0.9.7",
@@ -18,18 +18,18 @@
    }
   },
   "P2ROUD": {
-   "version": "0.9.8",
-   "note": "K-space of radial, UTE and ZTE scans shown on a Cartesian grid; multi-slab scans joined at their real spacing; off-center radial inversion-recovery scans at their planned position.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/p2roud-v0.9.8",
+   "version": "0.9.9",
+   "note": "Multi-slab 3D scans joined without dark bands; all slabs of accelerated multi-slab 3D fast spin echo scans reconstructed.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/p2roud-v0.9.9",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.9.8/P2ROUD-0.9.8-macOS-arm64.dmg",
-    "sha256": "4dfba5965039a1c120747c5998044e2b0285b15d154f49a07e506345b96accad",
-    "size": 147002368
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.9.9/P2ROUD-0.9.9-macOS-arm64.dmg",
+    "sha256": "cf92b376554fb94209738240a2a2df9b704e3881904d0c8ad9298a252df10ad6",
+    "size": 147012096
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.9.8/P2ROUD-0.9.8-setup.exe",
-    "sha256": "9a6c346c9eeb004bdbb323ef11b68365ca5478b518bf261c2dfbc50826658f39",
-    "size": 119319320
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.9.9/P2ROUD-0.9.9-setup.exe",
+    "sha256": "dab89993919080f664a977f8ddaac260484b51c43e86b103d9ff9e438e0ed850",
+    "size": 119320563
    }
   },
   "T1mapp": {
