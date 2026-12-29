@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-29T15:40:09Z",
+ "published": "2026-12-29T23:36:12Z",
  "apps": {
   "Retrospective": {
    "version": "0.9.8",
@@ -18,18 +18,18 @@
    }
   },
   "P2ROUD": {
-   "version": "0.9.9",
-   "note": "Multi-slab 3D scans joined without dark bands; all slabs of accelerated multi-slab 3D fast spin echo scans reconstructed.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/p2roud-v0.9.9",
+   "version": "1.0.0",
+   "note": "Reads the fast 3D UTE scans of aumc_ute3d_004. 3D UTE and ZTE exports have the right slice spacing when the slab differs from the field of view.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/p2roud-v1.0.0",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.9.9/P2ROUD-0.9.9-macOS-arm64.dmg",
-    "sha256": "cf92b376554fb94209738240a2a2df9b704e3881904d0c8ad9298a252df10ad6",
-    "size": 147012096
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v1.0.0/P2ROUD-1.0.0-macOS-arm64.dmg",
+    "sha256": "f7002d135d84790c5e7ce7d0531ee3c80248b4966095f948b535be3474a86f14",
+    "size": 147073024
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v0.9.9/P2ROUD-0.9.9-setup.exe",
-    "sha256": "dab89993919080f664a977f8ddaac260484b51c43e86b103d9ff9e438e0ed850",
-    "size": 119320563
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v1.0.0/P2ROUD-1.0.0-setup.exe",
+    "sha256": "20b910f8a373921d23fb61599077d7dc985b362ee5bce4f0f0d129657bca1acd",
+    "size": 119337437
    }
   },
   "T1mapp": {
