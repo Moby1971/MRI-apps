@@ -1,20 +1,20 @@
 {
  "format": 1,
- "published": "2026-12-29T23:36:12Z",
+ "published": "2026-12-29T23:39:22Z",
  "apps": {
   "Retrospective": {
-   "version": "0.9.8",
-   "note": "The window for opening a scan now shows every raw data file that the app can read. The text in the trajectory box is centered.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v0.9.8",
+   "version": "0.9.9",
+   "note": "Reads the fast self-gated 3D UTE scans of aumc_ute3d_004, for heart movies. Sharper and more even 3D UTE movies. 3D UTE and ZTE exports have the right slice spacing when the slab differs from the field of view.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v0.9.9",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.9.8/Retrospective-0.9.8-macOS-arm64.dmg",
-    "sha256": "bee98d0aa00b4ee2614c4227afa00375b4e08cfd64bbeceaf864200a1a6a1b85",
-    "size": 458142208
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.9.9/Retrospective-0.9.9-macOS-arm64.dmg",
+    "sha256": "f968ff2f2ef7cd4d8411b99b4d1c02be82b7927174753ecb5f1792517e2e0930",
+    "size": 458177536
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.9.8/Retrospective-0.9.8-setup.exe",
-    "sha256": "09676363ba1f4ba60b7565a058d260d29d788448c8271e9ea4dc6e344043b9e1",
-    "size": 378821941
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.9.9/Retrospective-0.9.9-setup.exe",
+    "sha256": "f59db45875e74accd63156d3768d417b1a9b6a4dcdf6d658c88802d3665b352e",
+    "size": 378925666
    }
   },
   "P2ROUD": {
