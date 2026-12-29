@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-25T12:04:46Z",
+ "published": "2026-12-29T03:07:21Z",
  "apps": {
   "Retrospective": {
    "version": "0.9.5",
@@ -126,18 +126,18 @@
    }
   },
   "DATAapp": {
-   "version": "0.5.5",
-   "note": "More reliable on network drives; backups leave copies changed at the destination as they are.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/dataapp-v0.5.5",
+   "version": "0.5.6",
+   "note": "The lab's newer sequences recognized and classified.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/dataapp-v0.5.6",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.5.5/DATAapp-0.5.5-macOS-arm64.dmg",
-    "sha256": "82b54485ffce19b139942bfdeadb6a92432d9b5f492fcb0f600b8fb982d51233",
-    "size": 87599616
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.5.6/DATAapp-0.5.6-macOS-arm64.dmg",
+    "sha256": "da5c01d7272ca100ec74e9a5a626ebbaf04bb069f8ffe72f0da26ee13ab3f140",
+    "size": 87630848
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.5.5/DATAapp-0.5.5-setup.exe",
-    "sha256": "90e1046ad7edc363e120c2ad2642662e4e1d057f17c218400e4339018ff615dd",
-    "size": 80364417
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.5.6/DATAapp-0.5.6-setup.exe",
+    "sha256": "6505213bae5b516ab479ef13b50519ffb644594380e6bcd9c55b7c30dae2649f",
+    "size": 80366391
    }
   },
   "MAPapp": {
