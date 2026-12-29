@@ -1,20 +1,20 @@
 {
  "format": 1,
- "published": "2026-12-29T15:32:10Z",
+ "published": "2026-12-29T15:40:09Z",
  "apps": {
   "Retrospective": {
-   "version": "0.9.7",
-   "note": "Off-center radial inversion-recovery scans at their planned position.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v0.9.7",
+   "version": "0.9.8",
+   "note": "The window for opening a scan now shows every raw data file that the app can read. The text in the trajectory box is centered.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v0.9.8",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.9.7/Retrospective-0.9.7-macOS-arm64.dmg",
-    "sha256": "bba2aeccc29fa9b0c91ddc4f4778d30604e70d872ba01824775489c967be0ca7",
-    "size": 458149376
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.9.8/Retrospective-0.9.8-macOS-arm64.dmg",
+    "sha256": "bee98d0aa00b4ee2614c4227afa00375b4e08cfd64bbeceaf864200a1a6a1b85",
+    "size": 458142208
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.9.7/Retrospective-0.9.7-setup.exe",
-    "sha256": "f32d2684cd4ba8faab622e15157e673df2c5ab038d0343c83666f2758640b266",
-    "size": 378922406
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.9.8/Retrospective-0.9.8-setup.exe",
+    "sha256": "09676363ba1f4ba60b7565a058d260d29d788448c8271e9ea4dc6e344043b9e1",
+    "size": 378821941
    }
   },
   "P2ROUD": {
