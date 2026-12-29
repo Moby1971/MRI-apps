@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-29T03:07:21Z",
+ "published": "2026-12-29T03:11:04Z",
  "apps": {
   "Retrospective": {
    "version": "0.9.5",
@@ -96,18 +96,18 @@
    }
   },
   "SHIMapp": {
-   "version": "0.7.3",
-   "note": "Field maps and reports no longer store the computer's folder path.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/shimapp-v0.7.3",
+   "version": "0.7.4",
+   "note": "Exact echo times for multi-echo FLASH scans.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/shimapp-v0.7.4",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/shimapp-v0.7.3/SHIMapp-0.7.3-macOS-arm64.dmg",
-    "sha256": "27f4f9356e592d0828a93abdafa018aa16a60c0404b8cda36f0dc2a393871162",
-    "size": 132457984
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/shimapp-v0.7.4/SHIMapp-0.7.4-macOS-arm64.dmg",
+    "sha256": "bee6add475e5a249816fb7c9d2cbe70ff19eba9767d342bfca1a2505d9c52a0d",
+    "size": 132473344
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/shimapp-v0.7.3/SHIMapp-0.7.3-setup.exe",
-    "sha256": "852ed889eec52f014a60b0ec75065e26157f21753ab847881c09c5bca27735e4",
-    "size": 108298547
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/shimapp-v0.7.4/SHIMapp-0.7.4-setup.exe",
+    "sha256": "2718d4c5e6df6dede57ab68b149fe38c14d27ecc513e2577e92b785fdea9be25",
+    "size": 108341841
    }
   },
   "TRAJapp": {
