@@ -1,20 +1,20 @@
 {
  "format": 1,
- "published": "2026-12-29T11:25:32Z",
+ "published": "2026-12-29T12:09:30Z",
  "apps": {
   "Retrospective": {
-   "version": "0.9.6",
-   "note": "Cardiac T1 from radial inversion-recovery scans; multi-echo cines for T2*; several navigators combined for a steadier trigger.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v0.9.6",
+   "version": "0.9.7",
+   "note": "Off-center radial inversion-recovery scans at their planned position.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v0.9.7",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.9.6/Retrospective-0.9.6-macOS-arm64.dmg",
-    "sha256": "29df24c13648528d7c77958fc2ec3ef6ac09e53c35422af75e1d546ed51b937c",
-    "size": 458170368
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.9.7/Retrospective-0.9.7-macOS-arm64.dmg",
+    "sha256": "bba2aeccc29fa9b0c91ddc4f4778d30604e70d872ba01824775489c967be0ca7",
+    "size": 458149376
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.9.6/Retrospective-0.9.6-setup.exe",
-    "sha256": "29a49ddc5d02a326de3fa947d13e4effe57fc76c2ea485e84a20cb4eba5bcda2",
-    "size": 378907096
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v0.9.7/Retrospective-0.9.7-setup.exe",
+    "sha256": "f32d2684cd4ba8faab622e15157e673df2c5ab038d0343c83666f2758640b266",
+    "size": 378922406
    }
   },
   "P2ROUD": {
