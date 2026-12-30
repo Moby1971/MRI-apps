@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-30T11:39:49Z",
+ "published": "2026-12-30T11:40:44Z",
  "apps": {
   "Retrospective": {
    "version": "0.9.9",
@@ -126,18 +126,18 @@
    }
   },
   "DATAapp": {
-   "version": "0.5.6",
-   "note": "The lab's newer sequences recognized and classified.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/dataapp-v0.5.6",
+   "version": "0.5.7",
+   "note": "MP2RAGE scans recognized as T1 maps.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/dataapp-v0.5.7",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.5.6/DATAapp-0.5.6-macOS-arm64.dmg",
-    "sha256": "da5c01d7272ca100ec74e9a5a626ebbaf04bb069f8ffe72f0da26ee13ab3f140",
-    "size": 87630848
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.5.7/DATAapp-0.5.7-macOS-arm64.dmg",
+    "sha256": "35650d772f2233659c32785240419fd3748f84ca01d8ef8082d1bf05f123f0eb",
+    "size": 87653888
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.5.6/DATAapp-0.5.6-setup.exe",
-    "sha256": "6505213bae5b516ab479ef13b50519ffb644594380e6bcd9c55b7c30dae2649f",
-    "size": 80366391
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.5.7/DATAapp-0.5.7-setup.exe",
+    "sha256": "b0da87e7303b552544d8fbb92cd837908a7421dbe0621b3f0279454f7ded10d7",
+    "size": 80384676
    }
   },
   "MAPapp": {
