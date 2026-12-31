@@ -1,20 +1,20 @@
 {
  "format": 1,
- "published": "2026-12-31T10:11:40Z",
+ "published": "2026-12-31T10:22:06Z",
  "apps": {
   "Retrospective": {
-   "version": "1.0.0",
-   "note": "Reads MP2RAGE scans with a navigator and makes their two images for every heart phase, which MAPapp turns into T1 maps. Compressed sensing with all its weights at zero now gives the normal image.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v1.0.0",
+   "version": "1.0.1",
+   "note": "On Windows, compressed sensing is faster on computers without a graphics card.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v1.0.1",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v1.0.0/Retrospective-1.0.0-macOS-arm64.dmg",
-    "sha256": "b27fe81dc366d0b56a2ca6adbbe90de560fac5470fa5f56b4a912664874ee6d1",
-    "size": 458334720
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v1.0.1/Retrospective-1.0.1-macOS-arm64.dmg",
+    "sha256": "20f01a662904fd189763b7d3917d35a104a4223f231dbdfd93c8ebb70ec3bf16",
+    "size": 458362880
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v1.0.0/Retrospective-1.0.0-setup.exe",
-    "sha256": "b5e5f8ea94ea78f75d29679659716b0c858fd1fbdca8c7886524f8f5deea293c",
-    "size": 378957445
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v1.0.1/Retrospective-1.0.1-setup.exe",
+    "sha256": "619bd2b0ad932dff85ad97ee084f255962e48c84d0a10686951c37f167e20978",
+    "size": 378909195
    }
   },
   "P2ROUD": {
