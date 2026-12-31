@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-31T12:19:20Z",
+ "published": "2026-12-31T12:51:51Z",
  "apps": {
   "Retrospective": {
    "version": "1.0.1",
@@ -96,18 +96,18 @@
    }
   },
   "SHIMapp": {
-   "version": "0.7.5",
-   "note": "Compressed-sensing reconstruction with all its weights at zero now gives the normal image.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/shimapp-v0.7.5",
+   "version": "0.7.6",
+   "note": "Closing the window that offers a new version no longer causes an error.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/shimapp-v0.7.6",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/shimapp-v0.7.5/SHIMapp-0.7.5-macOS-arm64.dmg",
-    "sha256": "b906bc11dda0eaff266d5314829711a90bc4d1e4d5ccf7c5347ece0ce9a476e3",
-    "size": 132490752
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/shimapp-v0.7.6/SHIMapp-0.7.6-macOS-arm64.dmg",
+    "sha256": "03458b0ea0f1c0f19ac3c809819e9c15b0ec256628b94d94a349145de779de82",
+    "size": 132488704
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/shimapp-v0.7.5/SHIMapp-0.7.5-setup.exe",
-    "sha256": "8a29a7ab3412ba50e8875d0b2e36f7cc22d356334810c7b7cc013a46506e4afe",
-    "size": 108311480
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/shimapp-v0.7.6/SHIMapp-0.7.6-setup.exe",
+    "sha256": "76121595bfeffcfbce3e4144c39c90220e326254e45d4e31f4e5756f706b2d93",
+    "size": 108329254
    }
   },
   "TRAJapp": {
