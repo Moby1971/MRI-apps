@@ -1,20 +1,20 @@
 {
  "format": 1,
- "published": "2026-12-31T15:39:44Z",
+ "published": "2026-12-31T16:57:48Z",
  "apps": {
   "Retrospective": {
-   "version": "1.0.1",
-   "note": "On Windows, compressed sensing is faster on computers without a graphics card.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v1.0.1",
+   "version": "1.0.2",
+   "note": "ZTE flip angles are now shown correctly. Fast ZTE time series are left to P2ROUD.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/retrospective-v1.0.2",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v1.0.1/Retrospective-1.0.1-macOS-arm64.dmg",
-    "sha256": "20f01a662904fd189763b7d3917d35a104a4223f231dbdfd93c8ebb70ec3bf16",
-    "size": 458362880
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v1.0.2/Retrospective-1.0.2-macOS-arm64.dmg",
+    "sha256": "36947d0a5544c14d9133bd3300adcc762ff17bc4a10bfb26567696660c9c1d3f",
+    "size": 458342400
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v1.0.1/Retrospective-1.0.1-setup.exe",
-    "sha256": "619bd2b0ad932dff85ad97ee084f255962e48c84d0a10686951c37f167e20978",
-    "size": 378909195
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/retrospective-v1.0.2/Retrospective-1.0.2-setup.exe",
+    "sha256": "6d68eda74dd739d83c9b24c2936c0ea56050b07145eaecf152c008bc23376b2c",
+    "size": 378925611
    }
   },
   "P2ROUD": {
