@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-31T17:08:05Z",
+ "published": "2026-12-31T17:31:59Z",
  "apps": {
   "Retrospective": {
    "version": "1.0.2",
@@ -141,18 +141,18 @@
    }
   },
   "MAPapp": {
-   "version": "0.6.4",
-   "note": "3D fingerprinting: T₂ in accelerated scans agrees better with longer scans, and scans with extra T₂ preparations for short and long T₂ can be used. The Fit button has its own fingerprint icon. You can now look through the images while a fit runs, and the time field no longer says 'Finished' when a new fit starts. On Windows, compressed sensing with BART can be faster on computers without a graphics card.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/mapapp-v0.6.4",
+   "version": "0.6.5",
+   "note": "Less noisy T₁ and T₂ maps from 3D fingerprinting.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/mapapp-v0.6.5",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.6.4/MAPapp-0.6.4-macOS-arm64.dmg",
-    "sha256": "3df5ae1a76d74c63fa783b70047e81b9150615dd1d6db1e3fc6de7f9caf093c3",
-    "size": 182086144
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.6.5/MAPapp-0.6.5-macOS-arm64.dmg",
+    "sha256": "f47091060645e61583781a78de760442a82327f6ca3761caeb9e5ac6162000eb",
+    "size": 182125568
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.6.4/MAPapp-0.6.4-setup.exe",
-    "sha256": "b812eaf428d9bc63928bbf562584c9aee191089992edc31e2b8fa82bf148b5c9",
-    "size": 132595134
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.6.5/MAPapp-0.6.5-setup.exe",
+    "sha256": "b3bb59a52bb3f73849f5abed3060a17a69ea2f0191a6208f2ac59f59cfd586fa",
+    "size": 132593714
    }
   }
  }
