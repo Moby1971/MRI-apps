@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-31T10:28:09Z",
+ "published": "2026-12-31T12:08:52Z",
  "apps": {
   "Retrospective": {
    "version": "1.0.1",
@@ -111,18 +111,18 @@
    }
   },
   "TRAJapp": {
-   "version": "0.4.1",
-   "note": "Makes the sampling tables for MP2RAGE scans, 2D and 3D.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/trajapp-v0.4.1",
+   "version": "0.4.2",
+   "note": "Closing the window that offers a new version no longer causes an error.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/trajapp-v0.4.2",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/trajapp-v0.4.1/TRAJapp-0.4.1-macOS-arm64.dmg",
-    "sha256": "0988cce029052cbbd08b1f53ff343ccb2b30780fde10742b06af450b8129ace7",
-    "size": 77408256
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/trajapp-v0.4.2/TRAJapp-0.4.2-macOS-arm64.dmg",
+    "sha256": "d24a72a8a17e1e90e1e5f3f2ec9306940793f766522a27aa292f916b86946147",
+    "size": 77403136
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/trajapp-v0.4.1/TRAJapp-0.4.1-setup.exe",
-    "sha256": "0884e62748dbe66a851d134e9db9fcb3c0959d79de7cdc8c3cb43a02ea1d9929",
-    "size": 70079766
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/trajapp-v0.4.2/TRAJapp-0.4.2-setup.exe",
+    "sha256": "d95e3a8ecbf6106bd412c8167aebb00eaa1540e88f28a9059374a086e9df7c64",
+    "size": 70085475
    }
   },
   "DATAapp": {
