@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-31T10:25:01Z",
+ "published": "2026-12-31T10:28:09Z",
  "apps": {
   "Retrospective": {
    "version": "1.0.1",
@@ -142,7 +142,7 @@
   },
   "MAPapp": {
    "version": "0.6.4",
-   "note": "3D fingerprinting: T₂ in accelerated scans agrees better with longer scans, and scans with extra T₂ preparations for short and long T₂ can be used. The Fit button has its own fingerprint icon. You can now look through the images while a fit runs, and the time field no longer says 'Finished' when a new fit starts. On Windows, model-based fitting is faster on computers without a graphics card.",
+   "note": "3D fingerprinting: T₂ in accelerated scans agrees better with longer scans, and scans with extra T₂ preparations for short and long T₂ can be used. The Fit button has its own fingerprint icon. You can now look through the images while a fit runs, and the time field no longer says 'Finished' when a new fit starts. On Windows, compressed sensing with BART can be faster on computers without a graphics card.",
    "release": "https://github.com/Moby1971/MRI-apps/releases/tag/mapapp-v0.6.4",
    "macos": {
     "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.6.4/MAPapp-0.6.4-macOS-arm64.dmg",
