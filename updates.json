@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-31T10:22:06Z",
+ "published": "2026-12-31T10:25:01Z",
  "apps": {
   "Retrospective": {
    "version": "1.0.1",
@@ -18,18 +18,18 @@
    }
   },
   "P2ROUD": {
-   "version": "1.0.2",
-   "note": "Reads and reconstructs 3D fingerprinting scans, one image for every block of the cycle, and shows their sequence diagram.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/p2roud-v1.0.2",
+   "version": "1.0.3",
+   "note": "3D fingerprinting images have less background signal. On Windows, compressed sensing is faster on computers without a graphics card.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/p2roud-v1.0.3",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v1.0.2/P2ROUD-1.0.2-macOS-arm64.dmg",
-    "sha256": "92916b8d1162812c430e783ba44a4377d6d7720f0f956d72d7176e2dd1aa9708",
-    "size": 147400704
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v1.0.3/P2ROUD-1.0.3-macOS-arm64.dmg",
+    "sha256": "45f179ce4055ae1d64fd5445b6dee1e391afe79746c3e55b3ce84c6e428dfafc",
+    "size": 147500032
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v1.0.2/P2ROUD-1.0.2-setup.exe",
-    "sha256": "2755606508a018bfb636a540653afcfadf5dc02ce6ec00548d5abf3ba24218b7",
-    "size": 119530502
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v1.0.3/P2ROUD-1.0.3-setup.exe",
+    "sha256": "28474fbbfe68e11919b6b484bad35b7866ae9b89129d83812f5dbc7f53a0f70b",
+    "size": 119585733
    }
   },
   "T1mapp": {
