@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-31T00:10:11Z",
+ "published": "2026-12-31T02:49:49Z",
  "apps": {
   "Retrospective": {
    "version": "1.0.0",
@@ -126,18 +126,18 @@
    }
   },
   "DATAapp": {
-   "version": "0.5.7",
-   "note": "MP2RAGE scans recognized as T1 maps.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/dataapp-v0.5.7",
+   "version": "0.5.8",
+   "note": "3D fingerprinting scans have their own category, and MAPapp is offered to open them.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/dataapp-v0.5.8",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.5.7/DATAapp-0.5.7-macOS-arm64.dmg",
-    "sha256": "35650d772f2233659c32785240419fd3748f84ca01d8ef8082d1bf05f123f0eb",
-    "size": 87653888
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.5.8/DATAapp-0.5.8-macOS-arm64.dmg",
+    "sha256": "43849cf9c1da2de20565c0d3e9f58b53db6380accf07de60252e93889901df6e",
+    "size": 87624704
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.5.7/DATAapp-0.5.7-setup.exe",
-    "sha256": "b0da87e7303b552544d8fbb92cd837908a7421dbe0621b3f0279454f7ded10d7",
-    "size": 80384676
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.5.8/DATAapp-0.5.8-setup.exe",
+    "sha256": "34006f58e88d2c2f5d40c91518476fc38bd8d4369f769c03594e099b99780acd",
+    "size": 80380710
    }
   },
   "MAPapp": {
