@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-31T03:55:03Z",
+ "published": "2026-12-31T10:11:40Z",
  "apps": {
   "Retrospective": {
    "version": "1.0.0",
@@ -141,18 +141,18 @@
    }
   },
   "MAPapp": {
-   "version": "0.6.3",
-   "note": "3D fingerprinting: T₂ of short-T₂ tissue is more accurate in accelerated scans, and T₁ of fluid no longer shows bands. The fit now accounts for the slab profile, and finds from the scan how the readout and preparation flip angles compare.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/mapapp-v0.6.3",
+   "version": "0.6.4",
+   "note": "3D fingerprinting: T₂ in accelerated scans agrees better with longer scans, and scans with extra T₂ preparations for short and long T₂ can be used. The Fit button has its own fingerprint icon. You can now look through the images while a fit runs, and the time field no longer says 'Finished' when a new fit starts. On Windows, model-based fitting is faster on computers without a graphics card.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/mapapp-v0.6.4",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.6.3/MAPapp-0.6.3-macOS-arm64.dmg",
-    "sha256": "64785c6717e936ca72330ee72d0f75afb3f9b1fc73a8b8005d7e8734cb3ce7ca",
-    "size": 182020608
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.6.4/MAPapp-0.6.4-macOS-arm64.dmg",
+    "sha256": "3df5ae1a76d74c63fa783b70047e81b9150615dd1d6db1e3fc6de7f9caf093c3",
+    "size": 182086144
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.6.3/MAPapp-0.6.3-setup.exe",
-    "sha256": "d14c8994f71bf12739e1684ecf4c3785f470e659942730005fd0d3813fbf2761",
-    "size": 132552062
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.6.4/MAPapp-0.6.4-setup.exe",
+    "sha256": "b812eaf428d9bc63928bbf562584c9aee191089992edc31e2b8fa82bf148b5c9",
+    "size": 132595134
    }
   }
  }
