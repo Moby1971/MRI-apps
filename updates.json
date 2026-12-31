@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-31T13:00:42Z",
+ "published": "2026-12-31T15:39:44Z",
  "apps": {
   "Retrospective": {
    "version": "1.0.1",
@@ -18,18 +18,18 @@
    }
   },
   "P2ROUD": {
-   "version": "1.0.3",
-   "note": "3D fingerprinting images have less background signal. On Windows, compressed sensing is faster on computers without a graphics card.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/p2roud-v1.0.3",
+   "version": "1.0.4",
+   "note": "Reads fast 3D ZTE time series (aumc_zte_005, one volume per second) and exports them as BIDS with a T₂-prepared ZTE scan as the anatomy. ZTE flip angles were shown ten times too high; they are now shown correctly in degrees.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/p2roud-v1.0.4",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v1.0.3/P2ROUD-1.0.3-macOS-arm64.dmg",
-    "sha256": "45f179ce4055ae1d64fd5445b6dee1e391afe79746c3e55b3ce84c6e428dfafc",
-    "size": 147500032
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v1.0.4/P2ROUD-1.0.4-macOS-arm64.dmg",
+    "sha256": "5771ec4f46f25ca7c1e92708e63a822d76a308316468edacc0c2e08ee93703bd",
+    "size": 147647488
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v1.0.3/P2ROUD-1.0.3-setup.exe",
-    "sha256": "28474fbbfe68e11919b6b484bad35b7866ae9b89129d83812f5dbc7f53a0f70b",
-    "size": 119585733
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v1.0.4/P2ROUD-1.0.4-setup.exe",
+    "sha256": "eca5ad49e442bc843514086e2fb30af35dbb3a9b56772dea88b8ac69c6e46db1",
+    "size": 119621162
    }
   },
   "T1mapp": {
