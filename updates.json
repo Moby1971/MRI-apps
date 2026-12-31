@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-31T02:49:49Z",
+ "published": "2026-12-31T02:54:52Z",
  "apps": {
   "Retrospective": {
    "version": "1.0.0",
@@ -18,18 +18,18 @@
    }
   },
   "P2ROUD": {
-   "version": "1.0.1",
-   "note": "Reads and reconstructs MP2RAGE scans, 2D and 3D, also undersampled. The Linear / Cartesian switch of the K-space tab appears only for radial scans. Compressed sensing with all its weights at zero now gives the normal image.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/p2roud-v1.0.1",
+   "version": "1.0.2",
+   "note": "Reads and reconstructs 3D fingerprinting scans, one image for every block of the cycle, and shows their sequence diagram.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/p2roud-v1.0.2",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v1.0.1/P2ROUD-1.0.1-macOS-arm64.dmg",
-    "sha256": "c1ee5fff4f0463dc9d51c1198b8410cc8899c5e1f10992a4e2ac8ec47f678bda",
-    "size": 147196416
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v1.0.2/P2ROUD-1.0.2-macOS-arm64.dmg",
+    "sha256": "92916b8d1162812c430e783ba44a4377d6d7720f0f956d72d7176e2dd1aa9708",
+    "size": 147400704
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v1.0.1/P2ROUD-1.0.1-setup.exe",
-    "sha256": "30d459b8ce9c7cb59e33a02c809c487e722185897673c255223bd7339f9e3d7e",
-    "size": 119411187
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/p2roud-v1.0.2/P2ROUD-1.0.2-setup.exe",
+    "sha256": "2755606508a018bfb636a540653afcfadf5dc02ce6ec00548d5abf3ba24218b7",
+    "size": 119530502
    }
   },
   "T1mapp": {
