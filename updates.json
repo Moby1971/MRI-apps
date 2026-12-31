@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-31T16:57:48Z",
+ "published": "2026-12-31T17:08:05Z",
  "apps": {
   "Retrospective": {
    "version": "1.0.2",
@@ -126,18 +126,18 @@
    }
   },
   "DATAapp": {
-   "version": "0.5.9",
-   "note": "Closing the window that offers a new version no longer causes an error.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/dataapp-v0.5.9",
+   "version": "0.6.0",
+   "note": "ZTE repetition times and flip angles are now shown correctly, also for scans already in the database.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/dataapp-v0.6.0",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.5.9/DATAapp-0.5.9-macOS-arm64.dmg",
-    "sha256": "3a4f27594e8b1f07948c3c81d6f816a700a9b69ce570e4cbffa66bc952dc4234",
-    "size": 87633920
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.6.0/DATAapp-0.6.0-macOS-arm64.dmg",
+    "sha256": "0b9d2c458f0f1cbed267d2bece881296be59440dc3496ee3d3e72a2de2285de7",
+    "size": 87665152
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.5.9/DATAapp-0.5.9-setup.exe",
-    "sha256": "2b4bb3ae6a67048a4948dd9c63dc60b795192c22c4dc2fe73b22c73bf6040cf3",
-    "size": 80377867
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/dataapp-v0.6.0/DATAapp-0.6.0-setup.exe",
+    "sha256": "7eedf7ca7ba2892fafcb13a2a9858a8779b89476a0c5bf8621c7098262b98f03",
+    "size": 80405480
    }
   },
   "MAPapp": {
