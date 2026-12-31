@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published": "2026-12-31T02:54:52Z",
+ "published": "2026-12-31T03:55:03Z",
  "apps": {
   "Retrospective": {
    "version": "1.0.0",
@@ -141,18 +141,18 @@
    }
   },
   "MAPapp": {
-   "version": "0.6.2",
-   "note": "T1 and T2 maps from one 3D fingerprinting scan, together with its flip angle map. T1 maps from MP2RAGE scans, 2D and 3D, also undersampled, with the flip angles from an AFI scan of the same exam. Flip angle maps from AFI scans, corrected for the profile of the slab. Image registration is four to five times faster, with the same result. The exact fit of segmented inversion recovery scans is faster, and the app says beforehand how long it takes. Compressed sensing with all its weights at zero now gives the normal image.",
-   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/mapapp-v0.6.2",
+   "version": "0.6.3",
+   "note": "3D fingerprinting: T₂ of short-T₂ tissue is more accurate in accelerated scans, and T₁ of fluid no longer shows bands. The fit now accounts for the slab profile, and finds from the scan how the readout and preparation flip angles compare.",
+   "release": "https://github.com/Moby1971/MRI-apps/releases/tag/mapapp-v0.6.3",
    "macos": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.6.2/MAPapp-0.6.2-macOS-arm64.dmg",
-    "sha256": "5b9fc1eb0e63cbc1fc49c01f712ff35f9a5084062bde5021bc7d1e02fe67b8bc",
-    "size": 181923840
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.6.3/MAPapp-0.6.3-macOS-arm64.dmg",
+    "sha256": "64785c6717e936ca72330ee72d0f75afb3f9b1fc73a8b8005d7e8734cb3ce7ca",
+    "size": 182020608
    },
    "windows": {
-    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.6.2/MAPapp-0.6.2-setup.exe",
-    "sha256": "bdcdc73702c6a8b98cb04543c0bf8217c211723ba4f080cf1cbde6ccbf89d4fe",
-    "size": 132507941
+    "url": "https://github.com/Moby1971/MRI-apps/releases/download/mapapp-v0.6.3/MAPapp-0.6.3-setup.exe",
+    "sha256": "d14c8994f71bf12739e1684ecf4c3785f470e659942730005fd0d3813fbf2761",
+    "size": 132552062
    }
   }
  }
